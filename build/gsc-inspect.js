@@ -2,6 +2,7 @@
  * Index status of site URLs via the Search Console URL Inspection API.
  *
  * Usage: node build/gsc-inspect.js [url ...]   (default: every URL in sitemap.xml)
+ * Output: console table + gsc/inspect.csv (gsc/ is gitignored).
  * Auth: service_account.json, same as gsc-report.js. Quota: 2000 inspections/day per property.
  */
 const fs = require('fs');
@@ -34,6 +35,14 @@ async function main() {
         }
     }
     console.table(rows);
+
+    const cols = ['url', 'verdict', 'coverage', 'lastCrawl', 'canonical'];
+    const cell = (v) => (/[",\n]/.test(String(v ?? '')) ? `"${String(v).replace(/"/g, '""')}"` : String(v ?? ''));
+    const outDir = path.join(ROOT, 'gsc');
+    fs.mkdirSync(outDir, { recursive: true });
+    const outFile = path.join(outDir, 'inspect.csv');
+    fs.writeFileSync(outFile, [cols.join(','), ...rows.map((r) => cols.map((c) => cell(r[c])).join(','))].join('\n') + '\n');
+    console.log(`Saved ${path.relative(ROOT, outFile)}`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

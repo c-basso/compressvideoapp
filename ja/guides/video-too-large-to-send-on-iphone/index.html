@@ -16,7 +16,7 @@
     <meta name="apple-itunes-app" content="app-id=6808348626" />
     
     <!-- Core SEO -->
-    <meta name="keywords" content="iphone 動画 送れない, 動画 大きすぎて送れない iphone, iphone 動画 容量 送れない, imessage 動画 送れない, 動画 送れない 容量, 大きい動画 送り方 iphone" />
+    <meta name="keywords" content="iphone 動画 送れない, 動画 大きすぎて送れない iphone, iphone 動画 容量 送れない, imessage 動画 送れない, 動画 送れない 容量, 大きい動画 送り方 iphone, imessage 動画 サイズ 上限" />
     <meta name="author" content="c-basso" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow" />
@@ -85,7 +85,7 @@
 
     <link
       rel="stylesheet"
-      href="/style.css?v=1795618910941"
+      href="/style.css?v=1796833614869"
     />
     <script>document.documentElement.classList.add('js');</script>
     <!-- dev-links: on localhost / LAN dev servers, point absolute site links at the local copy (no effect in production) -->
@@ -165,7 +165,7 @@
             <p class="eyebrow"><span class="sticker sticker-sm">送れない</span></p>
             <h1>iPhoneで動画が大きすぎて送れないときの対処法</h1>
             <p class="guide-meta">
-              更新日 <time datetime="2026-11-25">2026年11月25日</time>
+              更新日 <time datetime="2026-12-09">2026年12月9日</time>
               · 1分で読めます
             </p>
             <div class="quick-answer">
@@ -190,23 +190,63 @@
             
 
             
-            <section class="guide-section" id="">
-              <h2>上限はどこで決まっているか</h2>
+            <section class="guide-section" id="limits">
+              <h2>iPhoneから動画を送るときのサイズ上限</h2>
+              
+              <p>動画の送り方ごとに上限があります。いちばん厳しいのはMMS（SMS）で、次がメールです。チャットアプリは、送った動画を再圧縮します。</p>
               
               
               
+              <div class="geo-table-wrap">
+                <table class="geo-compare-table">
+                  <thead>
+                    <tr><th scope="col">送り方</th><th scope="col">上限</th></tr>
+                  </thead>
+                  <tbody>
+                    
+                    <tr><td>MMS（SMS、緑の吹き出し）</td><td>通信会社ごとに異なる小さい上限（例：米国のVerizonは動画3.5MBまで）</td></tr>
+                    
+                    <tr><td>iMessage（青の吹き出し）</td><td>公式の上限は非公開。実際には約100MBが目安</td></tr>
+                    
+                    <tr><td>Messenger</td><td>ファイルは100MBまで</td></tr>
+                    
+                    <tr><td>Gmailの添付ファイル</td><td>25MB</td></tr>
+                    
+                    <tr><td>Outlook.comの添付ファイル</td><td>20MB</td></tr>
+                    
+                    <tr><td>Discord（無料アカウント）</td><td>20MB</td></tr>
+                    
+                    <tr><td>WhatsApp（書類として送信）</td><td>2GBまで</td></tr>
+                    
+                    <tr><td>AppleのメールのMail Drop</td><td>5GBまで（30日で期限切れになるリンク）</td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
               
-              <ul>
-                <li>iMessage：大きい動画も送れますが、途中でiOSが画質を下げることがあります。通信状態が悪いと、とても長い動画は失敗することがあります。</li><li>MMS・SMS（緑の吹き出し）：通信会社がメディアのサイズを小さく制限しているため、長い動画は失敗するか、ぼやけて届きます。</li><li>Messenger、Instagram、Snapchat、LINEなど：アプリごとに上限があり、送った動画を再圧縮します。</li><li>メール：Gmailは25MB、Outlook.comは20MBまで。</li>
-              </ul>
               
-              
-              
+              <p class="guide-note">通信会社やアプリの上限は変わることがあり、相手側の通信会社のほうが厳しい場合もあります。それでも送信に失敗するときは、表の数字よりさらに小さくしてください。</p>
               
               
               <ul class="guide-links">
                 <li><a class="text-link" href="/ja/">送れるサイズに動画を小さくするiPhoneアプリ →</a></li>
               </ul>
+              
+            </section>
+            
+            <section class="guide-section" id="">
+              <h2>上限を超えるとどうなるか</h2>
+              
+              
+              
+              
+              <ul>
+                <li>MMS（SMS）：通信会社の上限を超えた動画は、送信に失敗するか、小さくぼやけた状態で届きます。</li><li>iMessage：大きい動画もたいてい送れますが、iOSが画質を下げたり、トリミングを求めたりすることがあります。通信状態が悪いと、とても長い動画は失敗することがあります。</li><li>Messenger、Instagram、Snapchat、LINEなど：アプリごとに、送った動画を再圧縮します。</li><li>メール：添付できないか、メールアプリがクラウドのリンクで送る方法を提案します。</li>
+              </ul>
+              
+              
+              
+              
               
             </section>
             
@@ -327,6 +367,16 @@
                   <p class="faq-a">送る前にファイルを小さくします。必要な部分だけにトリミングしてからHEVCに圧縮し、アプリの上限を下回るまで解像度を下げます。どれだけ削ればいいかわかるように、先にサイズを確認しておきましょう。</p>
                 </article>
                 
+                <article class="faq-item">
+                  <h3 class="faq-q">iMessageのファイルサイズの上限はどれくらいですか？</h3>
+                  <p class="faq-a">Appleは上限を公開していません。約100MBまでの動画はたいてい送れますが、それより大きいとiOSが圧縮するか、トリミングを求められます。吹き出しが緑のときは通信会社のMMS（SMS）で送られていて、上限はずっと小さくなります。</p>
+                </article>
+                
+                <article class="faq-item">
+                  <h3 class="faq-q">大きすぎる動画をMMS（SMS）で送るにはどうすればいいですか？</h3>
+                  <p class="faq-a">MMSの上限はとても小さく、iPhoneの動画なら数秒分しか送れません。動画をトリミングして低い解像度で圧縮するか、上限がずっと大きいiMessage、LINE、WhatsApp、メールで送りましょう。</p>
+                </article>
+                
               </div>
             </section>
             
@@ -413,7 +463,7 @@
           <div>© 2026 c-basso · Compress Video</div>
           <p class="footer-updated">
             最終更新日：
-            <time datetime="2026-11-25">2026-11-25</time>
+            <time datetime="2026-12-09">2026-12-09</time>
           </p>
         </div>
       </footer>
@@ -421,16 +471,16 @@
     </div>
 
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"Article","headline":"iPhoneで動画が大きすぎて送れないときの対処法","description":"iPhoneのメッセージやメールで「動画が大きすぎて送れない」と表示されたら。Gmailは25MB、Outlookは20MBなどの上限と、送れるサイズに動画を小さくする方法を解説します。","image":["https://compressvideoapp.com/img/screenshots/2.webp"],"author":{"@type":"Organization","name":"c-basso","url":"https://compressvideoapp.com/","logo":{"@type":"ImageObject","url":"https://compressvideoapp.com/img/app-icon.webp"}},"publisher":{"@type":"Organization","name":"c-basso","url":"https://compressvideoapp.com/","logo":{"@type":"ImageObject","url":"https://compressvideoapp.com/img/app-icon.webp"}},"datePublished":"2026-11-25","dateModified":"2026-11-25","mainEntityOfPage":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/","inLanguage":"ja","about":{"@type":"MobileApplication","name":"Compress Video","url":"https://compressvideoapp.com/ja/","operatingSystem":"iOS"}}
+      {"@context":"https://schema.org","@type":"Article","headline":"iPhoneで動画が大きすぎて送れないときの対処法","description":"iPhoneのメッセージやメールで「動画が大きすぎて送れない」と表示されたら。Gmailは25MB、Outlookは20MBなどの上限と、送れるサイズに動画を小さくする方法を解説します。","image":["https://compressvideoapp.com/img/screenshots/2.webp"],"author":{"@type":"Organization","name":"c-basso","url":"https://compressvideoapp.com/","logo":{"@type":"ImageObject","url":"https://compressvideoapp.com/img/app-icon.webp"}},"publisher":{"@type":"Organization","name":"c-basso","url":"https://compressvideoapp.com/","logo":{"@type":"ImageObject","url":"https://compressvideoapp.com/img/app-icon.webp"}},"datePublished":"2026-11-25","dateModified":"2026-12-09","mainEntityOfPage":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/","inLanguage":"ja","about":{"@type":"MobileApplication","name":"Compress Video","url":"https://compressvideoapp.com/ja/","operatingSystem":"iOS"}}
     </script>
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"HowTo","name":"送れるサイズまで動画を小さくする","description":"1分ほどで完了。アップロードは不要です。","image":"https://compressvideoapp.com/img/screenshots/2.webp","totalTime":"PT1M","inLanguage":"ja","tool":[{"@type":"HowToTool","name":"Compress Video"}],"step":[{"@type":"HowToStep","position":1,"name":"Compress Videoで動画を開く","text":"Compress Videoを開いて写真またはファイルから動画を選ぶか、写真アプリで動画の共有ボタンをタップしてCompress Videoを選びます。","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/#step-1"},{"@type":"HowToStep","position":2,"name":"いらない部分をトリミング","text":"トリミングを開き、ハンドルをドラッグして必要な部分だけを残し、保存します。短い動画ほどファイルも小さくなります。","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/#step-2"},{"@type":"HowToStep","position":3,"name":"どこまで小さくするか決める","text":"圧縮設定を開きます。解像度のスライダーを下げ、必要ならフレームレートも下げて、音声を圧縮・そのまま・ミュートから選びます。","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/#step-3"},{"@type":"HowToStep","position":4,"name":"圧縮してサイズを確認","text":"圧縮をタップすると、新しいサイズとどれだけ小さくなったかが表示されます。元のサイズと圧縮後のサイズを切り替えて比べられます。","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/#step-4"},{"@type":"HowToStep","position":5,"name":"保存または共有","text":"圧縮後のファイルを写真に保存するか、メールやLINE、WhatsApp、Discordなどのアプリにそのまま共有します。","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/#step-5"}]}
     </script>
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"iMessageでは送れるのに、SMSやMMSでは送れないのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"iMessageはインターネット経由で送られ、上限が大きいからです。MMSは通信会社を経由し、上限がとても小さくなっています。どちらの場合も、圧縮すれば送りやすくなります。"}},{"@type":"Question","name":"圧縮すると動画の見た目は悪くなりますか？","acceptedAnswer":{"@type":"Answer","text":"HEVCで720pや1080pにする程度なら、スマホの画面ではほとんどわかりません。送る前に、アプリで元の動画と圧縮後の動画を比べてください。"}},{"@type":"Question","name":"大きすぎる動画を送るにはどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"送る前にファイルを小さくします。必要な部分だけにトリミングしてからHEVCに圧縮し、アプリの上限を下回るまで解像度を下げます。どれだけ削ればいいかわかるように、先にサイズを確認しておきましょう。"}}]}
+      {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"iMessageでは送れるのに、SMSやMMSでは送れないのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"iMessageはインターネット経由で送られ、上限が大きいからです。MMSは通信会社を経由し、上限がとても小さくなっています。どちらの場合も、圧縮すれば送りやすくなります。"}},{"@type":"Question","name":"圧縮すると動画の見た目は悪くなりますか？","acceptedAnswer":{"@type":"Answer","text":"HEVCで720pや1080pにする程度なら、スマホの画面ではほとんどわかりません。送る前に、アプリで元の動画と圧縮後の動画を比べてください。"}},{"@type":"Question","name":"大きすぎる動画を送るにはどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"送る前にファイルを小さくします。必要な部分だけにトリミングしてからHEVCに圧縮し、アプリの上限を下回るまで解像度を下げます。どれだけ削ればいいかわかるように、先にサイズを確認しておきましょう。"}},{"@type":"Question","name":"iMessageのファイルサイズの上限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"Appleは上限を公開していません。約100MBまでの動画はたいてい送れますが、それより大きいとiOSが圧縮するか、トリミングを求められます。吹き出しが緑のときは通信会社のMMS（SMS）で送られていて、上限はずっと小さくなります。"}},{"@type":"Question","name":"大きすぎる動画をMMS（SMS）で送るにはどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"MMSの上限はとても小さく、iPhoneの動画なら数秒分しか送れません。動画をトリミングして低い解像度で圧縮するか、上限がずっと大きいiMessage、LINE、WhatsApp、メールで送りましょう。"}}]}
     </script>
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"WebPage","name":"iPhoneで動画が大きすぎて送れないときの対処法","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/","description":"iPhoneのメッセージやメールで「動画が大きすぎて送れない」と表示されたら。Gmailは25MB、Outlookは20MBなどの上限と、送れるサイズに動画を小さくする方法を解説します。","dateModified":"2026-11-25","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"Compress Video","url":"https://compressvideoapp.com/ja/"}}
+      {"@context":"https://schema.org","@type":"WebPage","name":"iPhoneで動画が大きすぎて送れないときの対処法","url":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/","description":"iPhoneのメッセージやメールで「動画が大きすぎて送れない」と表示されたら。Gmailは25MB、Outlookは20MBなどの上限と、送れるサイズに動画を小さくする方法を解説します。","dateModified":"2026-12-09","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"Compress Video","url":"https://compressvideoapp.com/ja/"}}
     </script>
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://compressvideoapp.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://compressvideoapp.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"iPhoneで動画が大きすぎて送れないときの対処法","item":"https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/"}]}

@@ -1,12 +1,12 @@
 {
   "priority": 4,
-  "title": "Video Too Large to Send on iPhone? Fix It in a Minute",
-  "description": "iPhone says the video is too large to send in Messages, Mail or Messenger? See the limits (Gmail 25 MB, Outlook 20 MB) and shrink the clip so it sends.",
+  "title": "Video Too Large to Send on iPhone? Limits and a Quick Fix",
+  "description": "Video too large to send on iPhone? See the real limits: texts (MMS) about 1–3.5 MB, iMessage about 100 MB, Gmail 25 MB. Then shrink the clip so it sends.",
   "h1": "Video too large to send on iPhone: how to fix it",
   "eyebrow": "Too large to send",
   "card_title": "“Video too large to send”",
   "card_summary": "Why Messages, text and Messenger reject big clips, and how to make them fit.",
-  "keywords": "video too large to send iphone, video too large to send imessage, video too large to send text, video too long to send iphone, video too large to send messenger, how to send a video that is too large, how to send a video that is too big, video too big to send iphone",
+  "keywords": "video too large to send iphone, video too large to send imessage, video too large to send text, video too long to send iphone, video too large to send messenger, how to send a video that is too large, how to send a video that is too big, video too big to send iphone, imessage file size limit, how to text a video that is too large",
   "quick_answer": "The error means the clip is bigger than the app, carrier or server allows. Trim it and drag the resolution slider down in Compress Video, then share the compressed file instead of the original. For green-bubble texts (MMS), carriers allow only small files, so send through iMessage, email or a chat app when you can.",
   "intro": [
     "The message shows up in different words: “too large to send”, “file is too big”, or a send that fails silently. The cause is always the same: the file is above a size limit somewhere between you and the recipient."
@@ -18,18 +18,66 @@
   },
   "sections": [
     {
-      "heading": "Where the limit comes from",
-      "list": [
-        "iMessage: large clips are sent, but iOS may lower quality on the way; very long clips can still fail on poor connections.",
-        "MMS / text (green bubbles): carriers cap media at a small size, so long videos fail or arrive blurry.",
-        "Messenger, Instagram, Snapchat: each app has its own cap and recompresses what you send.",
-        "Email: Gmail 25 MB, Outlook.com 20 MB."
+      "id": "limits",
+      "heading": "Size limits for sending a video from iPhone",
+      "paragraphs": [
+        "Every way of sending a video has its own ceiling. Carrier texts are the tightest, email comes next, and chat apps recompress whatever you send."
       ],
+      "table": {
+        "head": [
+          "How you send it",
+          "Limit"
+        ],
+        "rows": [
+          [
+            "Text message / MMS (green bubble)",
+            "About 1–3.5 MB, set by the carrier (Verizon: 3.5 MB for video)"
+          ],
+          [
+            "iMessage (blue bubble)",
+            "No official limit; about 100 MB in practice"
+          ],
+          [
+            "Messenger",
+            "100 MB for files"
+          ],
+          [
+            "Gmail attachment",
+            "25 MB"
+          ],
+          [
+            "Outlook.com attachment",
+            "20 MB"
+          ],
+          [
+            "Discord (free account)",
+            "20 MB"
+          ],
+          [
+            "WhatsApp, sent as a document",
+            "Up to 2 GB"
+          ],
+          [
+            "Apple Mail with Mail Drop",
+            "Up to 5 GB, as a link that expires after 30 days"
+          ]
+        ]
+      },
+      "note": "Carrier and app limits change, and the recipient's carrier can be stricter than yours. If a send still fails, go smaller than the number in the table.",
       "links": [
         {
           "url": "/",
           "text": "Video compressor for iPhone: shrink clips so they send"
         }
+      ]
+    },
+    {
+      "heading": "What happens when a video is over the limit",
+      "list": [
+        "Text / MMS: a clip over the carrier limit fails to send or arrives small and blurry.",
+        "iMessage: large clips usually go through, but iOS may lower the quality or ask you to trim; very long clips can still fail on a poor connection.",
+        "Messenger, Instagram, Snapchat: each app recompresses what you send.",
+        "Email: the attachment is refused, or the mail app offers a cloud link instead."
       ]
     },
     {
@@ -78,6 +126,14 @@
     {
       "question": "How do I send a video that is too big?",
       "answer": "Make the file smaller before sending: trim it to the part you need, then compress it to HEVC and lower the resolution until it is under the app's limit. Check the size first so you know how much to cut."
+    },
+    {
+      "question": "What is the iMessage file size limit?",
+      "answer": "Apple does not publish one. Clips up to about 100 MB usually go through; larger ones are compressed by iOS, or you are asked to trim them. If the bubble is green, the message is going as a carrier text, where the limit is only a few megabytes."
+    },
+    {
+      "question": "How do I text a video that is too large?",
+      "answer": "A carrier text (MMS) carries only about 1–3.5 MB, which is a few seconds of iPhone video. Trim the clip and compress it at a low resolution, or send it through iMessage, WhatsApp or email, where the limits are far higher."
     }
   ],
   "related": [
@@ -87,5 +143,5 @@
     "how-to-check-video-size-on-iphone"
   ],
   "published": "2026-10-04",
-  "updated": "2026-11-25"
+  "updated": "2026-12-09"
 }

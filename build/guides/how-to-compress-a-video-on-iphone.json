@@ -6,7 +6,7 @@
   "eyebrow": "Compress video",
   "card_title": "Compress a video on iPhone",
   "card_summary": "iOS has no compress button. Here is the fastest way to make any clip smaller, on device.",
-  "keywords": "compress video iphone, how to compress a video on iphone, video compressor iphone, compress video iphone free, compress video iphone app, how to make a video smaller on iphone, make video file smaller iphone, shrink video size iphone",
+  "keywords": "compress video iphone, how to compress a video on iphone, video compressor iphone, compress video iphone free, compress video iphone app, how to make a video smaller on iphone, make video file smaller iphone, shrink video size iphone, compress video on iphone without app",
   "quick_answer": "iPhone has no built-in “compress” button for an existing video. Open it in Compress Video, optionally trim it, drag the resolution slider down in Compress settings, tap Compress and then Download Compressed. You get a smaller HEVC copy; the original stays untouched.",
   "intro": [
     "Phone videos are huge: a minute of 4K is easily more than 150 MB. That breaks email, chat apps and uploads, and fills storage fast.",
@@ -34,6 +34,43 @@
         {
           "url": "/",
           "text": "Free video compressor for iPhone"
+        }
+      ]
+    },
+    {
+      "id": "size-per-minute",
+      "heading": "How big iPhone videos are",
+      "paragraphs": [
+        "Size depends on resolution, frame rate and length. These are typical figures for the iPhone camera recording in HEVC; Settings → Camera → Record Video shows the numbers for your model."
+      ],
+      "table": {
+        "head": [
+          "Recording setting",
+          "One minute takes",
+          "A 25 MB email fits"
+        ],
+        "rows": [
+          [
+            "1080p at 30 fps",
+            "≈ 60 MB",
+            "≈ 25 seconds"
+          ],
+          [
+            "4K at 30 fps",
+            "≈ 170–190 MB",
+            "≈ 8 seconds"
+          ],
+          [
+            "4K at 60 fps",
+            "≈ 400 MB",
+            "≈ 4 seconds"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/guides/how-to-check-video-size-on-iphone/",
+          "text": "How to check video size on iPhone"
         }
       ]
     },
@@ -173,6 +210,14 @@
     {
       "question": "How do I make a video smaller on iPhone?",
       "answer": "Open it in a compressor such as Compress Video, trim the parts you don't need, lower the resolution or frame rate, and save the compressed copy. The app shows the new size before you save."
+    },
+    {
+      "question": "Can I compress a video on iPhone without an app?",
+      "answer": "Not a video you have already recorded. Photos can only trim it, and the Camera settings change future recordings only. iMovie can export at a lower resolution, but it is an app too and needs a project for each clip."
+    },
+    {
+      "question": "How much smaller does a compressed video get?",
+      "answer": "It depends on the settings. Re-encoding H.264 to HEVC at the same resolution often cuts the size by around half, and halving the resolution removes three quarters of the pixels. In the app's own example, a 1.7 MB clip became 240 KB, 86% smaller, after a heavy downscale."
     }
   ],
   "related": [
@@ -181,5 +226,5 @@
     "how-to-trim-and-compress-a-video-on-iphone"
   ],
   "published": "2026-10-04",
-  "updated": "2026-11-25"
+  "updated": "2026-12-09"
 }
