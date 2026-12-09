@@ -1,0 +1,167 @@
+{
+  "priority": 14,
+  "title": "How to Lower Video Quality on iPhone (Resolution & FPS)",
+  "description": "Lower video quality on iPhone two ways: change Camera settings for new recordings, or reduce the resolution of a video you already have. Screen recordings too.",
+  "h1": "How to lower video quality and resolution on iPhone",
+  "eyebrow": "Resolution",
+  "card_title": "Lower video quality on iPhone",
+  "card_summary": "Camera settings for new videos, a resolution slider for the ones you already have.",
+  "keywords": "how to lower video quality on iphone, how to lower iphone video quality, lower video resolution iphone, change video resolution iphone, reduce video quality iphone, lower screen recording quality iphone, change 4k video to 1080p iphone",
+  "quick_answer": "For new recordings, go to Settings → Camera → Record Video and choose a lower setting such as 1080p at 30 fps. That does not change videos you have already shot. To lower the quality of an existing video or a screen recording, open it in Compress Video, drag the resolution slider down, lower the frame rate if you like, and save the smaller copy.",
+  "intro": [
+    "Lower quality means a smaller file: less resolution, fewer frames per second, or both. It is the quickest way to stop videos filling your storage or bouncing off size limits.",
+    "iOS splits this into two jobs. The Camera setting covers what you record next. Videos already in Photos, and screen recordings, have to be re-encoded."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Compress Video file details with Trim Video and Compress buttons",
+    "caption": "Compress Video shows the current resolution and frame rate, then lets you lower both."
+  },
+  "sections": [
+    {
+      "id": "camera-settings",
+      "heading": "Lower the quality of new recordings",
+      "ordered": true,
+      "paragraphs": [
+        "This is the only built-in quality control, and it applies to future recordings only."
+      ],
+      "list": [
+        "Open Settings and tap Camera.",
+        "Tap Record Video.",
+        "Choose a lower setting, for example 1080p HD at 30 fps instead of 4K at 60 fps.",
+        "Optional: under Camera → Formats, choose High Efficiency so new videos are recorded in HEVC."
+      ],
+      "table": {
+        "head": [
+          "Camera setting",
+          "About one minute"
+        ],
+        "rows": [
+          [
+            "4K at 60 fps",
+            "≈ 400 MB"
+          ],
+          [
+            "4K at 30 fps",
+            "≈ 170–190 MB"
+          ],
+          [
+            "1080p at 30 fps",
+            "≈ 60 MB"
+          ]
+        ]
+      },
+      "note": "Typical HEVC figures; the Record Video screen lists the numbers for your iPhone."
+    },
+    {
+      "id": "existing-videos",
+      "heading": "Lower the quality of a video you already recorded",
+      "paragraphs": [
+        "Photos can trim a video, but it has no setting for resolution or frame rate. In Compress Video the resolution is a slider, so you choose exactly how far to go, and the aspect ratio stays the same."
+      ],
+      "table": {
+        "head": [
+          "Source",
+          "Slider",
+          "Result (landscape)"
+        ],
+        "rows": [
+          [
+            "4K (3840×2160)",
+            "50%",
+            "≈ 1920×1080"
+          ],
+          [
+            "4K (3840×2160)",
+            "≈ 33%",
+            "≈ 1280×720"
+          ],
+          [
+            "1080p (1920×1080)",
+            "≈ 67%",
+            "≈ 1280×720"
+          ],
+          [
+            "1080p (1920×1080)",
+            "50%",
+            "960×540"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/",
+          "text": "Video compressor for iPhone: lower resolution and frame rate"
+        },
+        {
+          "url": "/guides/how-to-compress-a-video-on-iphone/",
+          "text": "How to compress a video on iPhone"
+        }
+      ]
+    },
+    {
+      "id": "screen-recordings",
+      "heading": "Lower the quality of a screen recording",
+      "paragraphs": [
+        "The screen recorder in Control Center has no quality setting: it records at the resolution of the screen. To make a screen recording smaller, compress it afterwards. Screen recordings shrink well, because 30 fps or less is usually enough and large parts of the picture do not move."
+      ]
+    },
+    {
+      "heading": "What to lower first",
+      "list": [
+        "Resolution: the biggest saving. 4K to 1080p cuts the pixel count by four.",
+        "Frame rate: 60 fps to 30 fps roughly halves the frames; fine for talking and screen recordings.",
+        "Audio: a small saving. Mute it only when the sound does not matter."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Lower the quality of an existing video",
+    "intro": "About a minute, no upload.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the video in Compress Video",
+        "text": "Open Compress Video and pick the clip from Photos or Files, or tap Share on the video in Photos and choose Compress Video."
+      },
+      {
+        "name": "Trim what you don't need",
+        "text": "Tap Trim Video, drag the handles to keep only the part you need, and tap Save. Shorter clips are smaller clips."
+      },
+      {
+        "name": "Choose how small",
+        "text": "Open Compress settings. Drag the resolution slider down, lower the frame rate if needed, and set audio to compress, keep or mute."
+      },
+      {
+        "name": "Compress and check the size",
+        "text": "Tap Compress. The app shows the new size and how much smaller it is. Flip Original and Compressed to compare."
+      },
+      {
+        "name": "Save or share",
+        "text": "Tap Download Compressed to save the smaller copy to Photos, or share it straight to Mail, WhatsApp, Discord or any app."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I change a 4K video to 1080p on iPhone?",
+      "answer": "Open the video in Compress Video and set the resolution slider to 50%: a 3840×2160 clip becomes about 1920×1080. The original 4K file stays in Photos until you delete it."
+    },
+    {
+      "question": "Does lowering video quality save storage?",
+      "answer": "Yes. One minute of 4K at 30 fps is around 170–190 MB, against about 60 MB at 1080p. Lowering the Camera setting saves space on new videos; compressing old ones and deleting the originals frees space you have already used."
+    },
+    {
+      "question": "Can I lower video quality in the Photos app?",
+      "answer": "No. Photos can trim, crop and adjust a video, but it has no setting for resolution or frame rate. Use the Camera setting for new recordings and a compressor for existing ones."
+    }
+  ],
+  "related": [
+    "how-to-reduce-video-size-on-iphone-without-losing-quality",
+    "how-to-compress-a-video-on-iphone",
+    "how-to-free-up-iphone-storage-from-videos",
+    "how-to-check-video-size-on-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

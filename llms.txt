@@ -40,6 +40,10 @@
 - [How to free up iPhone storage by compressing videos](https://compressvideoapp.com/guides/how-to-free-up-iphone-storage-from-videos/): Videos eating your iPhone storage? Find the biggest clips, compress them to HEVC, keep the smaller copy and delete the original. Reclaim gigabytes fast.
 - [How to convert a video to HEVC on iPhone](https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/): Convert H.264 videos to HEVC (H.265) on iPhone to cut file size, often by about half, at the same resolution. What HEVC is and how to convert in a minute.
 - [How to check video size on iPhone](https://compressvideoapp.com/guides/how-to-check-video-size-on-iphone/): See how many MB a video takes on iPhone: tap ⓘ in Photos or use list view in Files, then compare it with the email and Discord limits before you send.
+- [What is Mail Drop on iPhone and how do you use it?](https://compressvideoapp.com/guides/what-is-mail-drop-on-iphone/): Mail Drop sends attachments up to 5 GB from iPhone Mail as an iCloud link that lasts 30 days. How to use it, what the recipient sees, and when to compress.
+- [How to send a long video from iPhone](https://compressvideoapp.com/guides/how-to-send-a-long-video-from-iphone/): Send a long video from iPhone without it failing or turning blurry: compare AirDrop, iCloud Link, Mail Drop, chat apps and compression, and pick the right one.
+- [How to lower video quality and resolution on iPhone](https://compressvideoapp.com/guides/how-to-lower-video-quality-on-iphone/): Lower video quality on iPhone two ways: change Camera settings for new recordings, or reduce the resolution of a video you already have. Screen recordings too.
+- [LINE video won't send from iPhone: limits and fixes](https://compressvideoapp.com/guides/how-to-send-a-long-video-on-line/): LINE cuts videos at 5 minutes in chats, and files are reported to cap at 1 GB. Trim or compress the clip on iPhone, or send it as a file, so it arrives whole.
 
 ## How-to guides (日本語)
 - [日本語 guides hub](https://compressvideoapp.com/ja/guides/)
@@ -54,6 +58,10 @@
 - [動画を圧縮してiPhoneのストレージを空ける方法](https://compressvideoapp.com/ja/guides/how-to-free-up-iphone-storage-from-videos/): 動画でiPhoneの容量がいっぱい？いちばん大きい動画を探してHEVCに圧縮し、小さいコピーを残して元の動画を削除。数GBの空きをすばやく取り戻せます。
 - [iPhoneで動画をHEVCに変換する方法](https://compressvideoapp.com/ja/guides/how-to-convert-video-to-hevc-on-iphone/): iPhoneでH.264の動画をHEVC（H.265）に変換して、同じ解像度のままファイルサイズを減らす方法。半分ほどになることも。HEVCとは何か、1分でできる変換手順を解説します。
 - [iPhoneで動画のサイズを確認する方法](https://compressvideoapp.com/ja/guides/how-to-check-video-size-on-iphone/): iPhoneで動画が何MBあるか確認する方法。写真アプリでは情報ボタン（ⓘ）、ファイルアプリではリスト表示で確認できます。送る前に、メールやDiscordの上限と比べましょう。
+- [LINEで動画が送れないときの原因と対処法（iPhone）](https://compressvideoapp.com/ja/guides/how-to-send-a-long-video-on-line/): LINEのトークで送れる動画は5分まで。5分を超えると途中で切れます。iPhoneでトリミングや圧縮をして送る方法、ファイルとして送る方法、送れないときの確認点を解説します。
+- [Mail Dropとは？iPhoneでの使い方](https://compressvideoapp.com/ja/guides/what-is-mail-drop-on-iphone/): Mail Dropは、iPhoneのメールアプリから最大5GBのファイルをiCloudのリンクとして送れる機能です。使い方、30日の期限、Gmailでの受け取り方、圧縮したほうがいい場合を解説します。
+- [iPhoneから長い動画を送る方法](https://compressvideoapp.com/ja/guides/how-to-send-a-long-video-from-iphone/): iPhoneの長い動画を、失敗したり画質が落ちたりせずに送る方法。AirDrop、iCloudリンク、Mail Drop、チャットアプリ、圧縮を比べて、相手と用途に合う方法を選べます。
+- [iPhoneで動画の画質と解像度を下げる方法](https://compressvideoapp.com/ja/guides/how-to-lower-video-quality-on-iphone/): iPhoneで動画の画質を下げる方法は2つ。これから撮る動画はカメラの設定で、撮影済みの動画や画面収録（画面録画）は解像度とフレームレートを下げて小さくします。
 
 ## Language pages
 - [en](https://compressvideoapp.com/)

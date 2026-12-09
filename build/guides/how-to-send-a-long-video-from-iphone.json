@@ -1,0 +1,181 @@
+{
+  "priority": 13,
+  "title": "How to Send a Long Video From iPhone: 5 Ways Compared",
+  "description": "Send a long video from iPhone without it failing or turning blurry: compare AirDrop, iCloud Link, Mail Drop, chat apps and compression, and pick the right one.",
+  "h1": "How to send a long video from iPhone",
+  "eyebrow": "Long videos",
+  "card_title": "Send a long video from iPhone",
+  "card_summary": "AirDrop, iCloud Link, Mail Drop, chat apps or a compressed copy: which one fits.",
+  "keywords": "how to send a long video from iphone, send long video iphone, how to send long videos on iphone, send large video from iphone, how to send a 10 minute video from iphone, share long video iphone",
+  "quick_answer": "Pick the method by who receives it. Someone next to you with an Apple device: AirDrop. Anyone, at full quality: an iCloud Link from Photos or Mail Drop, both of which expire after 30 days. A chat or email where the video should simply play: trim and compress it in Compress Video so it fits the app's limit, then send the smaller copy.",
+  "intro": [
+    "A long iPhone video is a big file: ten minutes of 4K is close to 2 GB. Texts, email and most chat apps refuse a file like that, or shrink it until it looks bad.",
+    "There are five ways around it. They differ in who can receive the video, how long it stays available, and whether the other person gets a file or a link."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Compress Video file details with Trim Video and Compress buttons",
+    "caption": "A compressed copy plays right in the chat or email, with no link to open."
+  },
+  "sections": [
+    {
+      "id": "methods",
+      "heading": "Five ways to send a long video",
+      "table": {
+        "head": [
+          "Method",
+          "Limit",
+          "Works with",
+          "Keep in mind"
+        ],
+        "rows": [
+          [
+            "AirDrop",
+            "No set limit",
+            "Apple devices nearby",
+            "Both people have to be close"
+          ],
+          [
+            "iCloud Link (Photos)",
+            "Expires after 30 days",
+            "Anyone with the link",
+            "Needs iCloud Photos; not available in every region"
+          ],
+          [
+            "Mail Drop (Mail)",
+            "5 GB, expires after 30 days",
+            "Any email address",
+            "The recipient gets a download link"
+          ],
+          [
+            "WhatsApp, sent as a document",
+            "Up to 2 GB",
+            "WhatsApp users",
+            "Sent as media, the video is recompressed"
+          ],
+          [
+            "Compressed copy",
+            "Fits whatever limit you need",
+            "Any app, iPhone or Android",
+            "Slightly lower quality, your choice"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/guides/what-is-mail-drop-on-iphone/",
+          "text": "What is Mail Drop and how to use it"
+        },
+        {
+          "url": "/guides/how-to-compress-a-video-for-whatsapp/",
+          "text": "How to compress a video for WhatsApp"
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "heading": "Which one to choose",
+      "list": [
+        "The person is next to you and has an iPhone, iPad or Mac: AirDrop.",
+        "They need the original, for example for editing: iCloud Link or Mail Drop.",
+        "It is going into a group chat, an email or to an Android phone: send a compressed copy, which plays everywhere and never expires.",
+        "Avoid plain text messages to Android: carrier texts allow only a few megabytes."
+      ],
+      "links": [
+        {
+          "url": "/",
+          "text": "Video compressor for iPhone: shrink a long video so it sends"
+        },
+        {
+          "url": "/guides/how-to-send-a-large-video-from-iphone-to-android/",
+          "text": "How to send a large video from iPhone to Android"
+        },
+        {
+          "url": "/guides/video-too-large-to-send-on-iphone/",
+          "text": "Video too large to send: limits for every app"
+        }
+      ]
+    },
+    {
+      "id": "how-long",
+      "heading": "How long can the video be?",
+      "paragraphs": [
+        "There is rarely a time limit; what counts is the size. Use the table to estimate yours."
+      ],
+      "table": {
+        "head": [
+          "Video length",
+          "4K at 30 fps",
+          "1080p at 30 fps"
+        ],
+        "rows": [
+          [
+            "1 minute",
+            "≈ 170–190 MB",
+            "≈ 60 MB"
+          ],
+          [
+            "5 minutes",
+            "≈ 0.9 GB",
+            "≈ 300 MB"
+          ],
+          [
+            "10 minutes",
+            "≈ 1.8 GB",
+            "≈ 600 MB"
+          ]
+        ]
+      },
+      "note": "Compressed to about 720p in HEVC, the same clips are much smaller. The app shows the exact size before you save."
+    }
+  ],
+  "steps": {
+    "heading": "Make a long video small enough to send",
+    "intro": "About a minute, no upload.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the video in Compress Video",
+        "text": "Open Compress Video and pick the clip from Photos or Files, or tap Share on the video in Photos and choose Compress Video."
+      },
+      {
+        "name": "Trim what you don't need",
+        "text": "Tap Trim Video, drag the handles to keep only the part you need, and tap Save. Shorter clips are smaller clips."
+      },
+      {
+        "name": "Choose how small",
+        "text": "Open Compress settings. Drag the resolution slider down, lower the frame rate if needed, and set audio to compress, keep or mute."
+      },
+      {
+        "name": "Compress and check the size",
+        "text": "Tap Compress. The app shows the new size and how much smaller it is. Flip Original and Compressed to compare."
+      },
+      {
+        "name": "Save or share",
+        "text": "Tap Download Compressed to save the smaller copy to Photos, or share it straight to Mail, WhatsApp, Discord or any app."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I send a 10-minute video from my iPhone?",
+      "answer": "At full quality, share an iCloud Link from Photos or use Mail Drop in Mail; both give the recipient 30 days to download it. To send it inside a chat or email, compress it first: ten minutes at a lower resolution in HEVC is far smaller than the roughly 600 MB to 1.8 GB original."
+    },
+    {
+      "question": "Why does my iPhone say the video is too long to send?",
+      "answer": "The app you are sending with limits length or size. Messages may ask you to trim a long clip, and carrier texts allow only a few megabytes. Trim the video, compress it, or send a link instead."
+    },
+    {
+      "question": "How can I send a long video without losing quality?",
+      "answer": "Send the original as a link: iCloud Link or Mail Drop, or AirDrop if the person is nearby. If it has to be a file in a chat, WhatsApp can send documents up to 2 GB."
+    }
+  ],
+  "related": [
+    "video-too-large-to-send-on-iphone",
+    "what-is-mail-drop-on-iphone",
+    "how-to-send-a-large-video-from-iphone-to-android",
+    "how-to-send-a-long-video-on-line"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

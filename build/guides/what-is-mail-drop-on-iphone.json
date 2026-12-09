@@ -1,0 +1,176 @@
+{
+  "priority": 12,
+  "title": "What Is Mail Drop on iPhone? How to Send Large Videos",
+  "description": "Mail Drop sends attachments up to 5 GB from iPhone Mail as an iCloud link that lasts 30 days. How to use it, what the recipient sees, and when to compress.",
+  "h1": "What is Mail Drop on iPhone and how do you use it?",
+  "eyebrow": "Mail Drop",
+  "card_title": "What is Mail Drop?",
+  "card_summary": "Apple's way to email files up to 5 GB as a link. How it works, its limits, and when a smaller file is better.",
+  "keywords": "what is mail drop, mail drop iphone, how to use mail drop on iphone, mail drop limit, mail drop link expired, mail drop gmail, send large video mail drop",
+  "quick_answer": "Mail Drop is a feature of the iPhone Mail app that uploads a large attachment to iCloud and emails the recipient a download link instead of the file. It handles up to 5 GB per message, the link works for 30 days, and it does not use your iCloud storage. When Mail says an attachment is too large, tap Use Mail Drop.",
+  "intro": [
+    "Email was built for small files. Gmail stops at 25 MB and Outlook.com at 20 MB, while one minute of 4K video from an iPhone is around 170–190 MB.",
+    "Mail Drop is Apple's workaround. It is useful, but it sends a link, not the video itself, and that link expires. Here is how it works and when a compressed copy is the better choice."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/4.webp",
+    "alt": "Compressed video at 240 KB, small enough to attach to an email",
+    "caption": "If the recipient should get the video itself in their inbox, compress it under the attachment limit instead of sending a link.",
+    "hide_in_article": true
+  },
+  "sections": [
+    {
+      "id": "limits",
+      "heading": "Mail Drop limits",
+      "table": {
+        "head": [
+          "Limit",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Size per message, attachments included",
+            "Up to 5 GB"
+          ],
+          [
+            "How long the link works",
+            "30 days"
+          ],
+          [
+            "Total Mail Drop storage",
+            "1 TB; space frees up as old attachments expire"
+          ],
+          [
+            "iCloud storage used",
+            "None"
+          ]
+        ]
+      },
+      "note": "Figures from Apple Support's Mail Drop limits page."
+    },
+    {
+      "id": "recipient",
+      "heading": "What the recipient sees",
+      "paragraphs": [
+        "The recipient does not need an iPhone or an iCloud account. In Gmail, Outlook or any other mail app, the message arrives with a download link instead of an attachment. In Apple Mail the file usually shows up like a normal attachment."
+      ],
+      "list": [
+        "The link stops working after 30 days, so an old email cannot serve as an archive.",
+        "The video is downloaded at full size, which is slow on mobile data."
+      ]
+    },
+    {
+      "id": "mail-drop-or-compress",
+      "heading": "Mail Drop or a compressed video?",
+      "table": {
+        "head": [
+          "",
+          "Mail Drop",
+          "Compressed copy"
+        ],
+        "rows": [
+          [
+            "What arrives",
+            "A download link",
+            "The video, attached"
+          ],
+          [
+            "Quality",
+            "Original",
+            "Slightly lower, your choice"
+          ],
+          [
+            "Expires",
+            "After 30 days",
+            "Never"
+          ],
+          [
+            "Sent from",
+            "Apple Mail or iCloud.com",
+            "Any mail or chat app"
+          ],
+          [
+            "Best for",
+            "Originals for editing or archiving",
+            "Clips people just need to watch"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/",
+          "text": "Video compressor for iPhone: make a video small enough to attach"
+        },
+        {
+          "url": "/guides/how-to-email-a-large-video-from-iphone/",
+          "text": "How to email a video that is too large"
+        }
+      ]
+    },
+    {
+      "heading": "Prefer to attach the video itself?",
+      "paragraphs": [
+        "Open the clip in Compress Video, drag the resolution slider down until the Compressed size is under 25 MB for Gmail or 20 MB for Outlook.com, tap Download Compressed and attach the smaller copy. Nothing expires, and the recipient can watch it right in the email."
+      ]
+    },
+    {
+      "heading": "If Mail Drop is not offered or fails",
+      "list": [
+        "The attachment is small enough to send normally, so Mail does not ask.",
+        "The message is over 5 GB: trim or compress the video first.",
+        "The upload needs a steady connection; large videos are easier on Wi-Fi.",
+        "You are sending from the Gmail or Outlook app: Mail Drop exists only in Apple's Mail app and on iCloud.com.",
+        "You are not signed in to iCloud on the iPhone."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Send a video with Mail Drop on iPhone",
+    "intro": "Uses the built-in Mail app.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open the video in Photos",
+        "text": "Open the video in Photos, tap Share and choose Mail."
+      },
+      {
+        "name": "Write the email",
+        "text": "Add the recipient and a subject, then tap Send."
+      },
+      {
+        "name": "Choose Mail Drop",
+        "text": "When Mail warns that the attachment is too large, tap Use Mail Drop. The video uploads to iCloud in the background."
+      },
+      {
+        "name": "Tell the recipient about the deadline",
+        "text": "The link works for 30 days. After that the video has to be sent again."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is Mail Drop free?",
+      "answer": "Yes. It is included with an Apple Account, and Mail Drop attachments do not count against your iCloud storage."
+    },
+    {
+      "question": "How do I open a Mail Drop link in Gmail?",
+      "answer": "Open the email and tap the download link in the message. The file downloads from iCloud in the browser, and no Apple Account is needed. If the email is more than 30 days old the link has expired, and the sender has to send the video again."
+    },
+    {
+      "question": "Why did my Mail Drop link expire?",
+      "answer": "Every Mail Drop attachment is removed 30 days after it is sent. For something that should stay available, attach a compressed copy or share it from a cloud folder."
+    },
+    {
+      "question": "Can I use Mail Drop from the Gmail app?",
+      "answer": "No. Mail Drop works in Apple's Mail app and on iCloud.com. You can add your Gmail account to Apple Mail and send from there, or compress the video under Gmail's 25 MB limit."
+    }
+  ],
+  "related": [
+    "how-to-email-a-large-video-from-iphone",
+    "video-too-large-to-send-on-iphone",
+    "how-to-send-a-long-video-from-iphone",
+    "how-to-check-video-size-on-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

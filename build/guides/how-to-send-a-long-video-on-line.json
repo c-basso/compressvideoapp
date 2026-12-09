@@ -1,0 +1,131 @@
+{
+  "priority": 15,
+  "title": "LINE Video Won't Send? The 5-Minute Limit and How to Fix It",
+  "description": "LINE cuts videos at 5 minutes in chats, and files are reported to cap at 1 GB. Trim or compress the clip on iPhone, or send it as a file, so it arrives whole.",
+  "h1": "LINE video won't send from iPhone: limits and fixes",
+  "eyebrow": "LINE",
+  "card_title": "Send a long video on LINE",
+  "card_summary": "LINE cuts chat videos at 5 minutes. Trim, send as a file, or compress to fit.",
+  "keywords": "line video not sending, line video limit, line 5 minute video limit, send long video on line, line video cut off, line video file size limit",
+  "quick_answer": "LINE sends at most 5 minutes of video in a chat; anything longer is cut off at the 5-minute mark, sometimes without a warning. To send the whole thing, trim it to under 5 minutes, or send it as a file, where users report a limit of about 1 GB. If the video is too big to go as a file, compress it first in Compress Video.",
+  "intro": [
+    "Most “too large to send” problems are about megabytes. LINE is different: its main limit is the length of the video, not its size.",
+    "That changes the fix. Making a 7-minute video smaller will not get all of it through a chat; trimming it, or sending it as a file, will."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Trim screen in Compress Video with the selection from 0:04 to 0:16",
+    "caption": "Trim the clip to under five minutes, then compress what is left."
+  },
+  "sections": [
+    {
+      "id": "limits",
+      "heading": "LINE video limits",
+      "table": {
+        "head": [
+          "How you send it",
+          "Limit",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Video in a chat",
+            "5 minutes",
+            "Longer videos are cut at 5:00, and LINE recompresses the picture"
+          ],
+          [
+            "Size of a chat video",
+            "Not published",
+            "Length is what stops most sends"
+          ],
+          [
+            "Sent as a file",
+            "About 1 GB (user reports)",
+            "No 5-minute cut; arrives as the original file"
+          ]
+        ]
+      },
+      "note": "LINE does not publish these numbers in its help pages. The 5-minute cut is consistent across independent tests; the 1 GB file limit comes from user reports and may change."
+    },
+    {
+      "heading": "Why a LINE video fails to send",
+      "list": [
+        "It is longer than 5 minutes: LINE sends only the first 5 minutes.",
+        "It is too big to send as a file: over about 1 GB the send is refused.",
+        "The connection drops during the upload: send large videos on steady Wi-Fi.",
+        "LINE has no access to your photos: check Settings → Privacy & Security → Photos.",
+        "The format is unusual: videos edited or downloaded elsewhere may not play. Re-encoding the clip in a compressor usually fixes it."
+      ]
+    },
+    {
+      "heading": "Three ways to send a long video on LINE",
+      "ordered": true,
+      "list": [
+        "Trim it to under 5 minutes and send it in the chat as usual.",
+        "Send it as a file: in Photos, tap Share on the video and choose LINE, or tap + in the chat and choose File. If it is over the file limit, compress it first.",
+        "Split it: cut the video into parts under 5 minutes and send them one after another."
+      ],
+      "links": [
+        {
+          "url": "/",
+          "text": "Video compressor for iPhone: trim and shrink a clip before sending"
+        }
+      ]
+    },
+    {
+      "heading": "How compression helps",
+      "paragraphs": [
+        "Compression does not change the 5-minute rule, but it solves the two size problems: a long video that is over the file limit, and uploads that fail on a slow connection. A 10-minute 4K clip is close to 2 GB; at about 1080p in HEVC it is a fraction of that."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Trim and compress a video for LINE",
+    "intro": "About a minute, on your iPhone.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the video in Compress Video",
+        "text": "Open Compress Video and pick the clip from Photos or Files, or tap Share on the video in Photos and choose Compress Video."
+      },
+      {
+        "name": "Trim what you don't need",
+        "text": "Tap Trim Video, drag the handles to keep only the part you need, and tap Save. Shorter clips are smaller clips."
+      },
+      {
+        "name": "Choose how small",
+        "text": "Open Compress settings. Drag the resolution slider down, lower the frame rate if needed, and set audio to compress, keep or mute."
+      },
+      {
+        "name": "Compress and check the size",
+        "text": "Tap Compress. The app shows the new size and how much smaller it is. Flip Original and Compressed to compare."
+      },
+      {
+        "name": "Save or share",
+        "text": "Tap Download Compressed to save the smaller copy to Photos, or share it straight to Mail, WhatsApp, Discord or any app."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How long can a video be on LINE?",
+      "answer": "Up to 5 minutes when it is sent as a video in a chat. Longer videos are cut at the 5-minute mark. Sent as a file, the 5-minute rule does not apply."
+    },
+    {
+      "question": "Why did LINE send only part of my video?",
+      "answer": "Because it was longer than 5 minutes. LINE sends the first 5 minutes and drops the rest, and it does not always warn you. Trim the video to the part that matters, or send it as a file."
+    },
+    {
+      "question": "Does LINE reduce video quality?",
+      "answer": "Yes. Videos sent in a chat are recompressed, so they look softer than the original. Sending as a file keeps the file as it is; compress it yourself first if it is too large."
+    }
+  ],
+  "related": [
+    "video-too-large-to-send-on-iphone",
+    "how-to-trim-and-compress-a-video-on-iphone",
+    "how-to-send-a-long-video-from-iphone",
+    "how-to-compress-a-video-for-whatsapp"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

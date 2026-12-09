@@ -58,3 +58,24 @@ Relative US interest, same chart: `compress video iphone` 62 · `video too large
 | app to reduce video size · video size compressor app | `/` |
 
 Still excluded (intent filter above): online / free online, android, pc, mp4 converters, pdf.
+
+## GSC + Trends pass (2026-12-09)
+Source: `npm run gsc` (2026-09-09 → 2026-12-07) + Google Trends, past 12 months. Trends numbers are relative and comparable only inside one chart.
+
+EN, worldwide, benchmark `reduce video size iphone` 55–60: `mail drop iphone` 65 · `send long video iphone` 56 · `lower video quality iphone` 10 · `compress video for instagram` 6 · `video compressor app iphone` 5 · `airdrop video quality` 4 · `imessage video too long` 0 · `compress screen recording iphone` 0.
+JA, Japan, benchmark `動画 圧縮 iphone` 33: `line 動画 送れない` 52 · `mail drop` 12 · `画面録画 容量` 5 · `iphone 動画 送れない` 1.
+Locales, worldwide: `動画 圧縮 iphone` 55 · de `video komprimieren iphone` 9 · es `comprimir video iphone` 6 · fr 2 · zh-Hant 2 · ko 1 · it 1 · pt 0 → no third locale for now.
+
+### Guides added 2026-12-09 (en + ja)
+| # | Guide slug | Head keyword | Notes |
+|---|---|---|---|
+| 12 | what-is-mail-drop-on-iphone | what is mail drop / mail drop iphone | Informational; hand-off = "attach a compressed copy instead of a 30-day link". JA covers 「mail drop 受け取り方 gmail」 |
+| 13 | how-to-send-a-long-video-from-iphone | how to send a long video from iphone | Methods roundup (AirDrop, iCloud Link, Mail Drop, chat app, compress). Keep `video-too-large` about the error + limits to avoid overlap |
+| 14 | how-to-lower-video-quality-on-iphone | how to lower video quality on iphone | Camera settings + existing videos + screen recordings (JA 「画面録画 画質 下げる」) |
+| 15 | how-to-send-a-long-video-on-line | line 動画 送れない (JA-first) | LINE limit is length (5 min), not size; compression helps only for the file route / slow uploads |
+
+### Facts added (keep current)
+- Mail Drop: 5 GB per message, link 30 days, 1 TB total, does not use iCloud storage (Apple Support "Mail Drop limits")
+- iCloud Link (Photos): expires after 30 days, needs iCloud Photos, not available in every region (Apple Support)
+- LINE: chat video cut at 5 minutes (consistent across JP tests); file send ≈ 1 GB (user reports, not in LINE help); chat video size limit not published
+- MMS: Verizon 3.5 MB video; other US carriers ≈ 1 MB; iMessage: no official limit, ≈ 100 MB commonly reported; Messenger files 100 MB (raised from 25 MB in 2025, sources disagree)

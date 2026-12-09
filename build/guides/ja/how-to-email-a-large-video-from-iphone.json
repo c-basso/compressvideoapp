@@ -63,6 +63,12 @@
       "heading": "Mail Dropを使ったほうがいいとき",
       "paragraphs": [
         "編集用など、相手が元の画質のままのファイルを必要とする場合はMail Dropを使いましょう。リンクは30日で期限が切れ、ファイルは添付ではなくダウンロードで受け取ります。"
+      ],
+      "links": [
+        {
+          "url": "/ja/guides/what-is-mail-drop-on-iphone/",
+          "text": "Mail Dropとは？iPhoneでの使い方"
+        }
       ]
     }
   ],
@@ -108,11 +114,12 @@
     }
   ],
   "related": [
+    "what-is-mail-drop-on-iphone",
     "video-too-large-to-send-on-iphone",
     "how-to-compress-a-video-on-iphone",
     "how-to-trim-and-compress-a-video-on-iphone",
     "how-to-check-video-size-on-iphone"
   ],
   "published": "2026-11-25",
-  "updated": "2026-11-25"
+  "updated": "2026-12-09"
 }

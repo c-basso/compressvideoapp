@@ -62,6 +62,12 @@
       "heading": "When to use Mail Drop instead",
       "paragraphs": [
         "Use Mail Drop when the recipient needs the full-quality original, for example for editing. The link expires after 30 days and the file is downloaded rather than attached."
+      ],
+      "links": [
+        {
+          "url": "/guides/what-is-mail-drop-on-iphone/",
+          "text": "What is Mail Drop and how to use it"
+        }
       ]
     }
   ],
@@ -107,11 +113,12 @@
     }
   ],
   "related": [
+    "what-is-mail-drop-on-iphone",
     "video-too-large-to-send-on-iphone",
     "how-to-compress-a-video-on-iphone",
     "how-to-trim-and-compress-a-video-on-iphone",
     "how-to-check-video-size-on-iphone"
   ],
   "published": "2026-10-04",
-  "updated": "2026-11-25"
+  "updated": "2026-12-09"
 }

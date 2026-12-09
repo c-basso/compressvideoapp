@@ -1,0 +1,177 @@
+{
+  "en_slug": "what-is-mail-drop-on-iphone",
+  "priority": 13,
+  "title": "Mail Dropとは？iPhoneで大きい動画をメールで送る方法",
+  "description": "Mail Dropは、iPhoneのメールアプリから最大5GBのファイルをiCloudのリンクとして送れる機能です。使い方、30日の期限、Gmailでの受け取り方、圧縮したほうがいい場合を解説します。",
+  "h1": "Mail Dropとは？iPhoneでの使い方",
+  "eyebrow": "Mail Drop",
+  "card_title": "Mail Dropとは？",
+  "card_summary": "最大5GBのファイルをリンクで送れるAppleの機能。しくみと上限、小さくして送ったほうがいい場合。",
+  "keywords": "mail drop とは, mail drop iphone, mail drop 使い方, mail drop 受け取り方, mail drop gmail, mail drop 期限, iphone 動画 メール 大容量",
+  "quick_answer": "Mail Dropは、iPhoneのメールアプリに入っている機能です。大きい添付ファイルをiCloudにアップロードし、相手にはファイルの代わりにダウンロード用のリンクを送ります。1通あたり5GBまで送れて、リンクの有効期限は30日、iCloudストレージは使いません。添付ファイルが大きすぎるとメールアプリに表示されたら、Mail Dropを選んでください。",
+  "intro": [
+    "メールは、もともと小さいファイル向けのしくみです。Gmailは25MB、Outlook.comは20MBまでですが、iPhoneの4K動画は1分で約170〜190MBになります。",
+    "そこでAppleが用意しているのがMail Dropです。便利ですが、届くのは動画そのものではなくリンクで、そのリンクには期限があります。ここでは、しくみと、圧縮したコピーを送ったほうがいい場合を紹介します。"
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/4.webp",
+    "alt": "メールに添付できる240KBまで圧縮した動画",
+    "caption": "相手の受信トレイに動画そのものを届けたいなら、リンクで送る代わりに、添付の上限以下に圧縮しましょう。",
+    "hide_in_article": true
+  },
+  "sections": [
+    {
+      "id": "limits",
+      "heading": "Mail Dropの上限",
+      "table": {
+        "head": [
+          "項目",
+          "上限"
+        ],
+        "rows": [
+          [
+            "1通あたりのサイズ（添付ファイルを含む）",
+            "5GBまで"
+          ],
+          [
+            "リンクの有効期限",
+            "30日"
+          ],
+          [
+            "Mail Dropの保存容量の合計",
+            "1TB（古い添付ファイルの期限が切れると空きが戻ります）"
+          ],
+          [
+            "iCloudストレージの消費",
+            "なし"
+          ]
+        ]
+      },
+      "note": "数字はAppleサポートの情報によります。"
+    },
+    {
+      "id": "recipient",
+      "heading": "相手にはどう届くか（Gmailでの受け取り方）",
+      "paragraphs": [
+        "相手がiPhoneやiCloudのアカウントを持っている必要はありません。GmailやOutlookなどのメールアプリでは、添付ファイルの代わりに、ダウンロード用のリンクが入ったメールが届きます。Appleのメールアプリでは、たいてい普通の添付ファイルと同じように表示されます。"
+      ],
+      "list": [
+        "リンクは30日で使えなくなるので、古いメールを保管場所の代わりにはできません。",
+        "元のサイズのままダウンロードするため、モバイル通信では時間がかかります。"
+      ]
+    },
+    {
+      "id": "mail-drop-or-compress",
+      "heading": "Mail Dropと圧縮した動画、どちらで送る？",
+      "table": {
+        "head": [
+          "",
+          "Mail Drop",
+          "圧縮したコピー"
+        ],
+        "rows": [
+          [
+            "届くもの",
+            "ダウンロード用のリンク",
+            "添付された動画そのもの"
+          ],
+          [
+            "画質",
+            "元のまま",
+            "少し下がる（自分で調整できます）"
+          ],
+          [
+            "期限",
+            "30日で切れる",
+            "なし"
+          ],
+          [
+            "送信元",
+            "Appleのメールアプリ、iCloud.com",
+            "どのメールアプリやチャットアプリでも"
+          ],
+          [
+            "向いている用途",
+            "編集や保管のために元のファイルを渡すとき",
+            "見てもらうだけの動画"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/ja/",
+          "text": "メールに添付できるサイズまで小さくできる動画圧縮アプリ"
+        },
+        {
+          "url": "/ja/guides/how-to-email-a-large-video-from-iphone/",
+          "text": "iPhoneで大きすぎる動画をメールで送る方法"
+        }
+      ]
+    },
+    {
+      "heading": "動画そのものを添付したいときは",
+      "paragraphs": [
+        "Compress Videoで動画を開き、圧縮後のサイズがGmailなら25MB、Outlook.comなら20MBを下回るまで解像度のスライダーを下げ、小さいコピーを保存して添付します。期限切れの心配がなく、相手はメールの中でそのまま再生できます。"
+      ]
+    },
+    {
+      "heading": "Mail Dropが表示されない・失敗するとき",
+      "list": [
+        "添付ファイルが普通に送れるサイズなので、メールアプリが確認を出していない。",
+        "メール全体が5GBを超えている：先に動画をトリミングするか、圧縮してください。",
+        "アップロードには安定した通信が必要です。大きい動画はWi-Fiで送るほうが確実です。",
+        "GmailやOutlookのアプリから送ろうとしている：Mail Dropが使えるのは、AppleのメールアプリとiCloud.comだけです。",
+        "iPhoneでiCloudにサインインしていない。"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "iPhoneでMail Dropを使って動画を送る",
+    "intro": "iPhoneに最初から入っているメールアプリを使います。",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "写真アプリで動画を開く",
+        "text": "写真アプリで動画を開き、共有ボタンをタップしてメールを選びます。"
+      },
+      {
+        "name": "メールを書く",
+        "text": "宛先と件名を入力して、送信します。"
+      },
+      {
+        "name": "Mail Dropを選ぶ",
+        "text": "添付ファイルが大きすぎるという確認が表示されたら、Mail Dropを使うほうを選びます。動画はバックグラウンドでiCloudにアップロードされます。"
+      },
+      {
+        "name": "期限を相手に伝える",
+        "text": "リンクが使えるのは30日間です。期限が切れたら、もう一度送る必要があります。"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Mail Dropは無料ですか？",
+      "answer": "無料です。Appleアカウントがあれば使え、Mail Dropで送った添付ファイルはiCloudストレージを消費しません。"
+    },
+    {
+      "question": "GmailでMail Dropのリンクを受け取るにはどうすればいいですか？",
+      "answer": "届いたメールを開き、本文にあるダウンロード用のリンクをタップします。ファイルはブラウザでiCloudからダウンロードされ、Appleアカウントは必要ありません。送信から30日を過ぎているとリンクは期限切れなので、送り主にもう一度送ってもらってください。"
+    },
+    {
+      "question": "Mail Dropのリンクが期限切れになったのはなぜですか？",
+      "answer": "Mail Dropの添付ファイルは、送信から30日で削除されます。長く残しておきたいものは、圧縮したコピーを添付するか、クラウドのフォルダで共有しましょう。"
+    },
+    {
+      "question": "GmailアプリからMail Dropを使えますか？",
+      "answer": "使えません。Mail Dropが使えるのは、AppleのメールアプリとiCloud.comです。GmailのアカウントをAppleのメールアプリに追加してそこから送るか、動画をGmailの上限の25MB以下に圧縮してください。"
+    }
+  ],
+  "related": [
+    "how-to-email-a-large-video-from-iphone",
+    "video-too-large-to-send-on-iphone",
+    "how-to-send-a-long-video-from-iphone",
+    "how-to-check-video-size-on-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

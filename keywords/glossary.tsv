@@ -31,3 +31,9 @@ messages_app	Messages	メッセージ	iOS app	yes: iOS JP
 mms	MMS / text	MMS（SMS）	In JP iPhone→Android usually goes via SMS/MMS or +メッセージ; keep MMS	no: carrier-specific
 too_large	video too large to send	動画が大きすぎて送れない	Search phrasing in JP: 「動画 送れない 容量」	web
 app_buttons	Trim Video / Compress settings / Compress / Download Compressed	(described, not quoted)	JP in-app labels not verified on device → copy describes actions without 「」-quoting exact button names. Verify on a JP device and replace if needed.	no: needs device check
+line_talk	LINE chat	LINEのトーク	LINE JP term for a chat is トーク; file send = ファイルとして送る	web: LINE JP usage
+icloud_link	iCloud Link	iCloudリンク	Photos share option; expires after 30 days	yes: Apple Support JP
+icloud_photos	iCloud Photos	iCloud写真		yes: Apple Support JP
+apple_account	Apple Account	Appleアカウント	Formerly Apple ID	yes: Apple Support JP
+control_center	Control Center	コントロールセンター		yes: iOS JP
+privacy_photos	Settings → Privacy & Security → Photos	設定 → プライバシーとセキュリティ → 写真	iOS path	yes: iOS JP
