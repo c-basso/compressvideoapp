@@ -1,0 +1,96 @@
+{
+  "en_slug": "how-to-compress-a-video-for-whatsapp",
+  "priority": 5,
+  "title": "Video für WhatsApp komprimieren auf dem iPhone (2026)",
+  "description": "Video zu groß für WhatsApp oder unscharf angekommen? Komprimiere es vorher auf dem iPhone und bestimme die Qualität selbst, oder sende es als Dokument bis 2 GB.",
+  "h1": "Video für WhatsApp auf dem iPhone komprimieren",
+  "eyebrow": "WhatsApp",
+  "card_title": "Video für WhatsApp komprimieren",
+  "card_summary": "Damit WhatsApp dein Video nicht verhunzt: selbst komprimieren oder als Dokument senden.",
+  "keywords": "video für whatsapp komprimieren iphone, video zu groß für whatsapp, whatsapp video verkleinern iphone, langes video whatsapp senden iphone, whatsapp video unscharf, video komprimieren whatsapp",
+  "quick_answer": "WhatsApp komprimiert Videos, die du als Medien sendest, noch einmal. Deshalb kommen sie unscharf an oder werden abgelehnt. Komprimiere den Clip selbst in Compress Video (Regler für die Auflösung bei 4K-Clips auf etwa 50 %, HEVC) und sende ihn dann. Um die volle Qualität zu behalten, hängst du die komprimierte Datei stattdessen als Dokument an: WhatsApp nimmt Dokumente bis 2 GB an und komprimiert sie nicht erneut.",
+  "intro": [
+    "WhatsApp ist auf Tempo ausgelegt, nicht auf Qualität. Lange oder große Clips werden stark zusammengestaucht, und sehr große gehen gar nicht erst raus.",
+    "Wenn du selbst komprimierst, entscheidest du über den Kompromiss."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/4.webp",
+    "alt": "Komprimiertes Video in Compress Video, bereit zum Teilen an WhatsApp",
+    "caption": "Teile die komprimierte Datei direkt an WhatsApp."
+  },
+  "sections": [
+    {
+      "heading": "Medien oder Dokument in WhatsApp",
+      "table": {
+        "head": [
+          "Senden als",
+          "Was WhatsApp tut",
+          "Am besten für"
+        ],
+        "rows": [
+          [
+            "Foto & Video",
+            "Komprimiert erneut, spielt im Chat ab",
+            "Kurze Clips im Chat"
+          ],
+          [
+            "Dokument",
+            "Sendet die Datei unverändert, bis 2 GB",
+            "Qualität behalten, längere Videos"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/de/",
+          "text": "Videos komprimieren auf dem iPhone"
+        }
+      ]
+    },
+    {
+      "heading": "Welche Größe du anpeilen solltest",
+      "paragraphs": [
+        "Für die Wiedergabe im Chat hältst du Clips kurz und bei 720p bis 1080p. Bei Dokumenten gilt: Je kleiner die Datei, desto schneller lädt sie für alle in einer Gruppe hoch und herunter."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Video komprimieren und per WhatsApp senden",
+    "intro": "Funktioniert für Chats, Gruppen und den Status.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Clip öffnen",
+        "text": "Öffne Compress Video und wähle das Video oder teile es aus Fotos an die App."
+      },
+      {
+        "name": "Kürzen",
+        "text": "Öffne das Kürzen; für den Status behältst du den Teil, den du posten willst."
+      },
+      {
+        "name": "Komprimieren",
+        "text": "Zieh in den Komprimierungseinstellungen den Regler für die Auflösung bei 4K-Clips auf etwa 50 % (≈ 1080p) oder bei langen Videos tiefer, behalte den Ton und starte die Komprimierung."
+      },
+      {
+        "name": "An WhatsApp teilen",
+        "text": "Sichere die kleinere Kopie und teile sie an WhatsApp. Oder tippe in WhatsApp auf + → Dokument und wähle die Datei aus Dateien, um die erneute Komprimierung zu vermeiden."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum sind meine WhatsApp-Videos unscharf?",
+      "answer": "WhatsApp komprimiert Medien erneut, um Daten zu sparen. Sende den Clip als Dokument oder komprimiere ihn vorher selbst, damit WhatsApp weniger zu stauchen hat."
+    },
+    {
+      "question": "Wie sende ich ein langes Video per WhatsApp?",
+      "answer": "Kürze und komprimiere es in Compress Video und sende es dann als Dokument. Dokumente können bis zu 2 GB groß sein."
+    }
+  ],
+  "related": [
+    "video-zu-gross-zum-senden-iphone",
+    "video-komprimieren-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

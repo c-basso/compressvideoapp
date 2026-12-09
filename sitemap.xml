@@ -8,6 +8,7 @@
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/" />
     <priority>1.0</priority>
   </url>
@@ -17,6 +18,17 @@
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/" />
     <priority>1.0</priority>
   </url>
@@ -26,6 +38,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/" />
     <priority>0.8</priority>
   </url>
@@ -35,6 +48,17 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/" />
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/" />
     <priority>0.8</priority>
   </url>
@@ -53,6 +77,7 @@
     <lastmod>2026-10-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-compress-a-video-for-whatsapp/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-compress-a-video-for-whatsapp/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-fuer-whatsapp-komprimieren-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-compress-a-video-for-whatsapp/" />
     <priority>0.9</priority>
   </url>
@@ -62,6 +87,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-compress-a-video-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-compress-a-video-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-komprimieren-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-compress-a-video-on-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -71,6 +97,7 @@
     <lastmod>2026-10-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-convert-video-to-hevc-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-in-hevc-umwandeln-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -80,6 +107,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-email-a-large-video-from-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-email-a-large-video-from-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/grosses-video-per-e-mail-senden-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-email-a-large-video-from-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -116,6 +144,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-verkleinern-iphone-ohne-qualitaetsverlust/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
     <priority>0.9</priority>
   </url>
@@ -161,6 +190,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/video-too-large-to-send-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-zu-gross-zum-senden-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/video-too-large-to-send-on-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -188,6 +218,7 @@
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-compress-a-video-for-whatsapp/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-compress-a-video-for-whatsapp/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-fuer-whatsapp-komprimieren-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-compress-a-video-for-whatsapp/" />
     <priority>0.9</priority>
   </url>
@@ -197,6 +228,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-compress-a-video-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-compress-a-video-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-komprimieren-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-compress-a-video-on-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -206,6 +238,7 @@
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-convert-video-to-hevc-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-in-hevc-umwandeln-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -215,6 +248,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-email-a-large-video-from-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-email-a-large-video-from-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/grosses-video-per-e-mail-senden-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-email-a-large-video-from-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -251,6 +285,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-verkleinern-iphone-ohne-qualitaetsverlust/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
     <priority>0.9</priority>
   </url>
@@ -296,6 +331,7 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/video-too-large-to-send-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-zu-gross-zum-senden-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/video-too-large-to-send-on-iphone/" />
     <priority>0.9</priority>
   </url>
@@ -306,6 +342,66 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/what-is-mail-drop-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/what-is-mail-drop-on-iphone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/what-is-mail-drop-on-iphone/" />
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/grosses-video-per-e-mail-senden-iphone/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-email-a-large-video-from-iphone/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-email-a-large-video-from-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/grosses-video-per-e-mail-senden-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-email-a-large-video-from-iphone/" />
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/video-fuer-whatsapp-komprimieren-iphone/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-compress-a-video-for-whatsapp/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-compress-a-video-for-whatsapp/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-fuer-whatsapp-komprimieren-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-compress-a-video-for-whatsapp/" />
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/video-in-hevc-umwandeln-iphone/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-convert-video-to-hevc-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-in-hevc-umwandeln-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-convert-video-to-hevc-on-iphone/" />
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/video-komprimieren-iphone/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-compress-a-video-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-compress-a-video-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-komprimieren-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-compress-a-video-on-iphone/" />
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/video-verkleinern-iphone-ohne-qualitaetsverlust/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-verkleinern-iphone-ohne-qualitaetsverlust/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/how-to-reduce-video-size-on-iphone-without-losing-quality/" />
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://compressvideoapp.com/de/anleitungen/video-zu-gross-zum-senden-iphone/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compressvideoapp.com/guides/video-too-large-to-send-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compressvideoapp.com/ja/guides/video-too-large-to-send-on-iphone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://compressvideoapp.com/de/anleitungen/video-zu-gross-zum-senden-iphone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compressvideoapp.com/guides/video-too-large-to-send-on-iphone/" />
     <priority>0.9</priority>
   </url>
 

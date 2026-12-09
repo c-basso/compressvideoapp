@@ -12,7 +12,8 @@ const DEFAULT_LANGUAGE = 'en';
  */
 const LANGUAGES = [
     DEFAULT_LANGUAGE,
-    'ja'
+    'ja',
+    'de'
 ];
 
 const URLS = LANGUAGES.map((code) => ({
@@ -36,8 +37,10 @@ const PROJECT_ROOT_DIR = path.join(__dirname, '..');
 const GUIDE_LOCALE_CONFIG = {
     en: { dir: GUIDES_DIR, segment: GUIDES_PATH_SEGMENT },
     // Japanese: English slugs (ASCII URLs read better than percent-encoded kana in SERPs and shares)
-    ja: { dir: path.join(GUIDES_DIR, 'ja'), segment: 'ja/guides' }
-    // e.g. de: { dir: path.join(GUIDES_DIR, 'de'), segment: 'de/anleitungen' }
+    ja: { dir: path.join(GUIDES_DIR, 'ja'), segment: 'ja/guides' },
+    // German: slugs in German (they are ASCII and match how people search), partial guide set for now
+    // (see keywords/locales-plan.md for the rollout order).
+    de: { dir: path.join(GUIDES_DIR, 'de'), segment: 'de/anleitungen' }
 };
 
 function listJsonSlugs(dir) {

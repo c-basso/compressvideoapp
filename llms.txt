@@ -63,9 +63,19 @@
 - [iPhoneから長い動画を送る方法](https://compressvideoapp.com/ja/guides/how-to-send-a-long-video-from-iphone/): iPhoneの長い動画を、失敗したり画質が落ちたりせずに送る方法。AirDrop、iCloudリンク、Mail Drop、チャットアプリ、圧縮を比べて、相手と用途に合う方法を選べます。
 - [iPhoneで動画の画質と解像度を下げる方法](https://compressvideoapp.com/ja/guides/how-to-lower-video-quality-on-iphone/): iPhoneで動画の画質を下げる方法は2つ。これから撮る動画はカメラの設定で、撮影済みの動画や画面収録（画面録画）は解像度とフレームレートを下げて小さくします。
 
+## How-to guides (Deutsch)
+- [Deutsch guides hub](https://compressvideoapp.com/de/anleitungen/)
+- [Video auf dem iPhone komprimieren](https://compressvideoapp.com/de/anleitungen/video-komprimieren-iphone/): Video auf dem iPhone komprimieren in wenigen Schritten: kürzen, Auflösung oder Bildrate senken, als HEVC sichern. Kostenlos, auf dem Gerät und ohne Upload.
+- [Video auf dem iPhone verkleinern, ohne Qualität zu verlieren](https://compressvideoapp.com/de/anleitungen/video-verkleinern-iphone-ohne-qualitaetsverlust/): Video auf dem iPhone verkleinern und scharf halten: in HEVC umwandeln, Auflösung behalten, kürzen. Bildrate und Auflösung erst senken, wenn es zu groß bleibt.
+- [Ein zu großes Video vom iPhone per E-Mail senden](https://compressvideoapp.com/de/anleitungen/grosses-video-per-e-mail-senden-iphone/): Video zu groß für die E-Mail? Gmail erlaubt 25 MB, Outlook 20 MB. Komprimiere das Video auf dem iPhone unter das Limit oder nutze Mail Drop für große Dateien.
+- [Video zu groß zum Senden auf dem iPhone: So klappt es](https://compressvideoapp.com/de/anleitungen/video-zu-gross-zum-senden-iphone/): Video zu groß zum Senden auf dem iPhone? Die echten Limits: MMS wenige MB, iMessage ca. 100 MB, Gmail 25 MB. So verkleinerst du den Clip, damit er ankommt.
+- [Video für WhatsApp auf dem iPhone komprimieren](https://compressvideoapp.com/de/anleitungen/video-fuer-whatsapp-komprimieren-iphone/): Video zu groß für WhatsApp oder unscharf angekommen? Komprimiere es vorher auf dem iPhone und bestimme die Qualität selbst, oder sende es als Dokument bis 2 GB.
+- [Video auf dem iPhone in HEVC umwandeln](https://compressvideoapp.com/de/anleitungen/video-in-hevc-umwandeln-iphone/): H.264-Videos auf dem iPhone in HEVC (H.265) umwandeln und die Dateigröße bei gleicher Auflösung oft etwa halbieren. Was HEVC ist und wie es in 1 Minute geht.
+
 ## Language pages
 - [en](https://compressvideoapp.com/)
 - [ja](https://compressvideoapp.com/ja/)
+- [de](https://compressvideoapp.com/de/)
 
 ## LLM-ready Q&A facts
 ### How do I compress a video on iPhone?

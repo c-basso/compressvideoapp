@@ -1,0 +1,147 @@
+{
+  "en_slug": "video-too-large-to-send-on-iphone",
+  "priority": 4,
+  "title": "Video zu groß zum Senden auf dem iPhone? Limits und Lösung",
+  "description": "Video zu groß zum Senden auf dem iPhone? Die echten Limits: MMS wenige MB, iMessage ca. 100 MB, Gmail 25 MB. So verkleinerst du den Clip, damit er ankommt.",
+  "h1": "Video zu groß zum Senden auf dem iPhone: So klappt es",
+  "eyebrow": "Zu groß zum Senden",
+  "card_title": "„Video zu groß zum Senden“",
+  "card_summary": "Warum Nachrichten, MMS und Messenger große Clips ablehnen und wie du sie passend machst.",
+  "keywords": "video zu groß zum senden iphone, iphone video zu groß zum senden, video zu groß imessage, video zu groß zum verschicken, großes video senden iphone, video zu lang zum senden iphone, imessage dateigröße limit",
+  "quick_answer": "Die Meldung bedeutet, dass der Clip größer ist, als App, Mobilfunkanbieter oder Server erlauben. Kürze ihn, zieh in Compress Video den Regler für die Auflösung nach unten und teile dann die komprimierte Datei statt des Originals. Bei grünen Sprechblasen (MMS) erlauben die Anbieter nur sehr kleine Dateien; sende deshalb nach Möglichkeit per iMessage, E-Mail oder Chat-App.",
+  "intro": [
+    "Die Meldung hat viele Formen: „zu groß zum Senden“, „Datei ist zu groß“ oder ein Versand, der kommentarlos scheitert. Die Ursache ist immer dieselbe: Die Datei liegt irgendwo zwischen dir und dem Empfänger über einem Größenlimit."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Dateidetails in Compress Video mit Tasten zum Kürzen und Komprimieren",
+    "caption": "Clip kürzen und komprimieren, dann die kleinere Kopie teilen."
+  },
+  "sections": [
+    {
+      "id": "limits",
+      "heading": "Größenlimits beim Senden von Videos vom iPhone",
+      "paragraphs": [
+        "Jeder Weg, ein Video zu senden, hat seine eigene Obergrenze. MMS sind am engsten, dann kommt E-Mail, und Chat-Apps komprimieren alles, was du sendest, noch einmal."
+      ],
+      "table": {
+        "head": [
+          "Versandweg",
+          "Limit"
+        ],
+        "rows": [
+          [
+            "MMS (grüne Sprechblase)",
+            "Je nach Mobilfunkanbieter wenige MB (Beispiel USA: Verizon 3,5 MB für Videos)"
+          ],
+          [
+            "iMessage (blaue Sprechblase)",
+            "Kein offizielles Limit; in der Praxis etwa 100 MB"
+          ],
+          [
+            "Messenger",
+            "100 MB für Dateien"
+          ],
+          [
+            "Gmail-Anhang",
+            "25 MB"
+          ],
+          [
+            "Outlook.com-Anhang",
+            "20 MB"
+          ],
+          [
+            "Discord (kostenloser Account)",
+            "20 MB"
+          ],
+          [
+            "WhatsApp, als Dokument gesendet",
+            "Bis 2 GB"
+          ],
+          [
+            "Apple Mail mit Mail Drop",
+            "Bis 5 GB, als Link, der nach 30 Tagen abläuft"
+          ]
+        ]
+      },
+      "note": "Die Limits von Anbietern und Apps ändern sich, und der Anbieter des Empfängers kann strenger sein als deiner. Scheitert der Versand weiterhin, bleib unter dem Wert in der Tabelle.",
+      "links": [
+        {
+          "url": "/de/",
+          "text": "Videos komprimieren auf dem iPhone: Clips so verkleinern, dass sie ankommen"
+        }
+      ]
+    },
+    {
+      "heading": "Was passiert, wenn ein Video über dem Limit liegt",
+      "list": [
+        "MMS: Ein Clip über dem Limit des Anbieters wird nicht gesendet oder kommt klein und unscharf an.",
+        "iMessage: Große Clips gehen meist durch, iOS kann aber die Qualität senken oder dich zum Kürzen auffordern. Sehr lange Clips können bei schlechter Verbindung trotzdem scheitern.",
+        "Messenger, Instagram, Snapchat: Jede App komprimiert, was du sendest, noch einmal.",
+        "E-Mail: Der Anhang wird abgelehnt, oder die Mail-App bietet stattdessen einen Cloud-Link an."
+      ]
+    },
+    {
+      "heading": "Zu groß oder zu lang",
+      "paragraphs": [
+        "Manche Apps begrenzen die Dauer statt der Größe. Meldet eine App „zu lang“, kürze den Clip; meldet sie „zu groß“, komprimiere ihn. Beides zusammen verschafft dir den meisten Spielraum."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Das Video klein genug zum Senden machen",
+    "intro": "Etwa eine Minute, ohne Upload.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video in Compress Video öffnen",
+        "text": "Öffne Compress Video und wähle den Clip aus Fotos oder Dateien. Oder tippe in Fotos beim Video auf „Teilen“ und wähle Compress Video."
+      },
+      {
+        "name": "Überflüssiges wegschneiden",
+        "text": "Öffne das Kürzen, zieh die Griffe so, dass nur der benötigte Teil bleibt, und sichere. Kürzere Clips sind kleinere Clips."
+      },
+      {
+        "name": "Größe festlegen",
+        "text": "Öffne die Komprimierungseinstellungen. Zieh den Regler für die Auflösung nach unten, senke bei Bedarf die Bildrate und entscheide, ob der Ton komprimiert, behalten oder stummgeschaltet wird."
+      },
+      {
+        "name": "Komprimieren und Größe prüfen",
+        "text": "Starte die Komprimierung. Die App zeigt die neue Größe und um wie viel Prozent die Datei kleiner ist. Wechsle zwischen Original und komprimierter Version, um zu vergleichen."
+      },
+      {
+        "name": "Sichern oder teilen",
+        "text": "Sichere die kleinere Kopie in Fotos oder teile sie direkt an Mail, WhatsApp, Discord oder eine andere App."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum kann ich ein Video per iMessage senden, aber nicht als MMS?",
+      "answer": "iMessage läuft über das Internet und hat hohe Limits; MMS laufen über deinen Mobilfunkanbieter und haben sehr kleine Limits. Komprimieren hilft in beiden Fällen."
+    },
+    {
+      "question": "Sieht das Video nach dem Komprimieren schlecht aus?",
+      "answer": "Auf einem Handy-Display nicht, wenn du in HEVC bei 720p oder 1080p bleibst. Vergleiche vor dem Senden Original und komprimierte Version in der App."
+    },
+    {
+      "question": "Wie sende ich ein Video, das zu groß ist?",
+      "answer": "Mach die Datei vor dem Senden kleiner: Kürze sie auf den Teil, den du brauchst, komprimiere sie dann in HEVC und senke die Auflösung, bis sie unter dem Limit der App liegt. Prüfe vorher die Größe, damit du weißt, wie viel wegmuss."
+    },
+    {
+      "question": "Wie groß darf eine Datei bei iMessage sein?",
+      "answer": "Apple veröffentlicht kein Limit. Clips bis etwa 100 MB gehen meist durch; größere komprimiert iOS, oder du wirst zum Kürzen aufgefordert. Ist die Sprechblase grün, geht die Nachricht als MMS über den Mobilfunkanbieter, und das Limit liegt bei wenigen Megabyte."
+    },
+    {
+      "question": "Wie sende ich ein zu großes Video per MMS?",
+      "answer": "Eine MMS transportiert nur wenige Megabyte, das sind ein paar Sekunden iPhone-Video. Kürze den Clip und komprimiere ihn mit niedriger Auflösung, oder sende ihn per iMessage, WhatsApp oder E-Mail, wo die Limits weit höher liegen."
+    }
+  ],
+  "related": [
+    "grosses-video-per-e-mail-senden-iphone",
+    "video-fuer-whatsapp-komprimieren-iphone",
+    "video-komprimieren-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

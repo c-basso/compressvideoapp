@@ -58,4 +58,5 @@ Usage notes:
 ## Locales
 
 - Site locales: `en` (default) and `ja` (home `/ja/`, guides `/ja/guides/<english-slug>/`, sources `build/ja.json` + `build/guides/ja/*.json`, each with `en_slug`). Every English guide must have a `ja` twin — add both when creating a guide.
+- German (`de`, added 2026-12-09): home `/de/`, guides `/de/anleitungen/<german-slug>/`, sources `build/de.json` + `build/guides/de/*.json` (each with `en_slug`). Partial guide set on purpose: German does NOT need a twin for every English guide. Rollout order, open checks and the 2027-01-27 go/no-go checkpoint are in `keywords/locales-plan.md` — read it before touching locales.
 - Translation glossary: `keywords/glossary.tsv` (use with the `app-website-translation` skill). JP in-app button labels are not verified on a device, so JP copy describes actions instead of quoting button names.

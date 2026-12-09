@@ -1,0 +1,116 @@
+{
+  "en_slug": "how-to-email-a-large-video-from-iphone",
+  "priority": 3,
+  "title": "Großes Video per E-Mail senden vom iPhone (Gmail 25 MB)",
+  "description": "Video zu groß für die E-Mail? Gmail erlaubt 25 MB, Outlook 20 MB. Komprimiere das Video auf dem iPhone unter das Limit oder nutze Mail Drop für große Dateien.",
+  "h1": "Ein zu großes Video vom iPhone per E-Mail senden",
+  "eyebrow": "E-Mail",
+  "card_title": "Zu großes Video per E-Mail senden",
+  "card_summary": "Gmail stoppt bei 25 MB, Outlook bei 20 MB. Unter das Limit komprimieren und anhängen.",
+  "keywords": "video zu groß für email, video per mail senden zu groß, großes video per e-mail senden iphone, video verkleinern für email, gmail video zu groß, video für e-mail komprimieren iphone, mail drop video",
+  "quick_answer": "Die meisten E-Mail-Dienste begrenzen Anhänge: Gmail auf 25 MB, Outlook.com auf 20 MB. Komprimiere das Video in Compress Video, bis die komprimierte Größe unter diesem Wert liegt (zieh den Regler für die Auflösung nach unten, bis es passt), sichere die Kopie und teile sie an Mail oder Gmail. Für Dateien, die groß bleiben müssen, verschickt Mail Drop von Apple stattdessen einen Link.",
+  "intro": [
+    "Ein 4K-Clip von 30 Sekunden ist oft größer als jedes Anhangslimit. Mail bietet dann Mail Drop an, Gmail ersetzt die Datei durch einen Drive-Link, und manche Empfänger bekommen nie ein abspielbares Video.",
+    "Soll die Datei selbst im Postfach des Empfängers landen, mach sie passend."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/4.webp",
+    "alt": "Komprimiertes Video mit 240 KB, klein genug für einen E-Mail-Anhang",
+    "caption": "Ziel: eine komprimierte Größe unter dem Limit deines E-Mail-Anbieters."
+  },
+  "sections": [
+    {
+      "heading": "Limits für E-Mail-Anhänge",
+      "table": {
+        "head": [
+          "Dienst",
+          "Anhangslimit",
+          "Über dem Limit"
+        ],
+        "rows": [
+          [
+            "Gmail",
+            "25 MB",
+            "Wird durch einen Google-Drive-Link ersetzt"
+          ],
+          [
+            "Outlook.com",
+            "20 MB",
+            "Auf OneDrive hochladen und Link teilen"
+          ],
+          [
+            "Apple Mail + iCloud",
+            "Mail Drop bis 5 GB",
+            "Wird als Link gesendet, der nach 30 Tagen abläuft"
+          ]
+        ]
+      },
+      "note": "Firmen-Mailserver erlauben oft weniger. Scheitert der Versand, komprimiere stärker.",
+      "links": [
+        {
+          "url": "/de/",
+          "text": "Videos komprimieren auf dem iPhone: klein genug für die E-Mail"
+        }
+      ]
+    },
+    {
+      "heading": "Wie klein sollte das Video sein?",
+      "paragraphs": [
+        "Als Faustregel passt ein Clip von einer Minute bei etwa 720p und 30 fps in HEVC oft unter 25 MB, und kurze Clips können mehr Auflösung behalten. Compress Video zeigt die genaue Größe vor dem Sichern, du musst also nicht raten."
+      ]
+    },
+    {
+      "heading": "Wann Mail Drop die bessere Wahl ist",
+      "paragraphs": [
+        "Nutze Mail Drop, wenn der Empfänger das Original in voller Qualität braucht, zum Beispiel zum Bearbeiten. Der Link läuft nach 30 Tagen ab, und die Datei wird heruntergeladen statt angehängt."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Ein Video klein genug für die E-Mail machen",
+    "intro": "Funktioniert mit Apple Mail, Gmail und Outlook auf dem iPhone.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video öffnen",
+        "text": "Öffne Compress Video und wähle den Clip oder teile ihn aus Fotos an Compress Video."
+      },
+      {
+        "name": "Kürzen",
+        "text": "Öffne das Kürzen und behalte nur den Teil, den der Empfänger braucht."
+      },
+      {
+        "name": "Auflösung senken",
+        "text": "Zieh in den Komprimierungseinstellungen den Regler für die Auflösung nach unten (bei 4K auf etwa ein Drittel, bei 1080p auf etwa zwei Drittel ≈ 720p), senke bei Bedarf die Bildrate auf 30 fps, behalte den Ton und starte die Komprimierung."
+      },
+      {
+        "name": "Größe prüfen",
+        "text": "Die komprimierte Größe muss für Gmail unter 25 MB und für Outlook unter 20 MB liegen. Wenn nicht, zieh den Regler weiter nach unten oder kürze mehr."
+      },
+      {
+        "name": "Anhängen",
+        "text": "Sichere die kleinere Kopie, teile die Datei an Mail, Gmail oder Outlook und sende sie."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum fragt mein iPhone, ob ich Mail Drop verwenden will?",
+      "answer": "Weil der Anhang über dem Limit deines E-Mail-Anbieters liegt. Komprimiere das Video unter das Limit, um es direkt anzuhängen, oder akzeptiere Mail Drop, um einen Download-Link zu senden."
+    },
+    {
+      "question": "Kann ich ein 5-Minuten-Video vom iPhone per E-Mail senden?",
+      "answer": "Ja, wenn du es stark genug komprimierst: Fünf Minuten können mit niedriger Auflösung und reduzierter Bildrate unter 25 MB passen. Prüfe vor dem Senden die komprimierte Größe."
+    },
+    {
+      "question": "Wie sende ich ein Video, das für die E-Mail zu groß ist?",
+      "answer": "Komprimiere es unter das Anhangslimit (25 MB bei Gmail, 20 MB bei Outlook.com) und hänge die kleinere Kopie an. Oder sende es aus Apple Mail mit Mail Drop; dann wird statt der Datei ein Link verschickt."
+    }
+  ],
+  "related": [
+    "video-zu-gross-zum-senden-iphone",
+    "video-komprimieren-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "lang": "de",
+    "title": "Video komprimieren auf dem iPhone – kostenlos verkleinern",
+    "description": "Kostenlose App zum Komprimieren von Videos auf dem iPhone. Videos direkt auf dem Gerät verkleinern, ohne Upload. Kürzen, Größen vergleichen und senden.",
+    "keywords": "video komprimieren iphone, video verkleinern iphone, videos komprimieren iphone, video komprimieren app, videogröße reduzieren iphone, video zu groß zum senden, iphone video kleiner machen, video kompressor iphone, video komprimieren kostenlos iphone, video für whatsapp komprimieren, video für e-mail verkleinern",
+    "og_title": "Video komprimieren auf dem iPhone – kostenlos verkleinern",
+    "og_description": "Verkleinere große iPhone-Videos, damit sie per E-Mail, WhatsApp oder Discord wirklich ankommen. Kürzen, Original und komprimierte Größe vergleichen, kleinere Kopie sichern.",
+    "og_image_alt": "Compress Video für das iPhone: Ein Clip mit 1,7 MB wird auf 240 KB komprimiert, 86 % kleiner",
+    "twitter_title": "Video komprimieren auf dem iPhone – kostenlos verkleinern",
+    "twitter_description": "Verkleinere große iPhone-Videos, damit sie per E-Mail, WhatsApp oder Discord wirklich ankommen. Kürzen, Original und komprimierte Größe vergleichen, kleinere Kopie sichern.",
+    "twitter_image_alt": "Compress Video für das iPhone: Ein Clip mit 1,7 MB wird auf 240 KB komprimiert, 86 % kleiner"
+  },
+  "header": {
+    "app_name": "Compress Video",
+    "app_name_suffix": "Video-Kompressor für das iPhone",
+    "logo_alt": "App-Symbol von Compress Video",
+    "brand_name": "Compress Video",
+    "brand_subtitle": "Videos komprimieren auf dem iPhone",
+    "download_text": "Laden im App Store",
+    "download_aria_label": "Compress Video im App Store laden",
+    "download_text_small": "Laden im",
+    "download_text_big": "App Store"
+  },
+  "nav": {
+    "aria": "Hauptnavigation",
+    "how_it_works": "So funktioniert's",
+    "screenshots": "Screenshots",
+    "guides": "Anleitungen",
+    "faq": "FAQ",
+    "download": "App laden"
+  },
+  "hero": {
+    "kicker_value": "−86 %",
+    "kicker_text": "Echtes Beispiel aus der App: Clip mit 1,7 MB → 240 KB",
+    "title_prefix": "Videos komprimieren auf dem iPhone.",
+    "title_highlight": "Beim ersten Versuch gesendet.",
+    "title_suffix": "",
+    "subtitle": "Video zu groß zum Senden? Compress Video verkleinert es direkt auf deinem iPhone: Schneide weg, was du nicht brauchst, lege die Größe fest, vergleiche Original und komprimierte Version und sichere eine Datei, die in die Limits von E-Mail, WhatsApp und Discord passt.",
+    "cta_secondary_link": "So funktioniert's",
+    "cta_note": "Kostenloser Download · iOS 18.6+ · ohne Upload, direkt auf dem Gerät",
+    "proof_aria": "Fakten zur App",
+    "proof": [
+      {
+        "value": "HEVC",
+        "label": "moderner Codec, kleinere Dateien"
+      },
+      {
+        "value": "Auf dem Gerät",
+        "label": "Videos werden nie hochgeladen"
+      },
+      {
+        "value": "Kürzen + komprimieren",
+        "label": "in einer App"
+      }
+    ],
+    "device_image_src": "/img/screenshots/1.webp",
+    "device_image_alt": "Compress Video für das iPhone: Videos komprimieren",
+    "badge_before": "1,7 MB",
+    "badge_after": "240 KB"
+  },
+  "geo": {
+    "summary_aria": "Was diese App ist",
+    "summary_lead": "Compress Video (im App Store „Video File Compressor“) ist eine iPhone-App, die Videos in HEVC neu kodiert. Du stellst Auflösung, Bildrate und Ton ein, kannst vorher kürzen, siehst die Größe von Original und komprimierter Version und sicherst eine kleinere Kopie in Fotos oder teilst sie an eine andere App. Die Verarbeitung läuft auf dem Gerät; es wird nichts hochgeladen."
+  },
+  "download": {
+    "eyebrow": "Download",
+    "title": "Video File Compressor im App Store laden",
+    "subtitle": "Compress Video – Reduce size · Produktivität · iPhone",
+    "price": "Gratis",
+    "price_note": "Tägliche Gratis-Komprimierungen; Premium hebt das Tageslimit auf",
+    "requirements": "Erfordert iOS 18.6 oder neuer · 27,9 MB · Deutsch + 30 Sprachen · Ab 4 Jahren",
+    "facts_title": "Das bekommst du",
+    "facts": [
+      {
+        "value": "Fotos, Dateien, Teilen-Menü",
+        "label": "Importiere von überall, auch über die Aktionserweiterung."
+      },
+      {
+        "value": "Kürzen",
+        "label": "Behalte vor dem Komprimieren nur die Sekunden, die du brauchst."
+      },
+      {
+        "value": "Auflösung · fps · Ton",
+        "label": "Ton komprimieren, behalten oder stummschalten; Auflösung und Bildrate senken."
+      },
+      {
+        "value": "Original und komprimiert",
+        "label": "Sieh beide Größen, bevor du sicherst."
+      }
+    ],
+    "card_sub": "Video-Kompressor für das iPhone",
+    "card_note": "Kostenlos testen. Premium hebt das Tageslimit auf."
+  },
+  "screenshots": {
+    "eyebrow": "Screenshots",
+    "title": "Von zu groß zu versendbar in drei Bildschirmen",
+    "intro": "Direkt aus der App: die Dateidetails mit Kürzen und Komprimierungseinstellungen, der Bildschirm zum Kürzen und ein Ergebnis, das zeigt, wie viel kleiner die Datei geworden ist.",
+    "aria": "App-Screenshots, horizontal scrollen",
+    "items": [
+      {
+        "src": "/img/screenshots/2.webp",
+        "alt": "Dateidetails in Compress Video: 1,7 MB, 0:23, 460×816, H.264, mit Tasten zum Kürzen, für die Einstellungen und zum Komprimieren",
+        "caption": "Größe, Auflösung, Codec und Bildrate prüfen, dann komprimieren."
+      },
+      {
+        "src": "/img/screenshots/3.webp",
+        "alt": "Kürzen in Compress Video: Von einem Clip bleibt der Abschnitt von 0:04 bis 0:16",
+        "caption": "Erst kürzen, dann nur den Teil komprimieren, den du behältst."
+      },
+      {
+        "src": "/img/screenshots/4.webp",
+        "alt": "Ergebnis in Compress Video: 240 KB, 86 % kleiner, HEVC, mit Taste zum Sichern",
+        "caption": "Original und komprimierte Version vergleichen, dann die kleinere Kopie sichern."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "So funktioniert's",
+    "title": "Video in vier Schritten komprimieren",
+    "intro": "Keine Bitraten-Rechnerei. Clip wählen, Größe festlegen, sichern.",
+    "steps": [
+      "Wähle ein Video aus Fotos oder Dateien oder teile es aus einer anderen App an Compress Video.",
+      "Kürze das Video, um Überflüssiges zu entfernen (optional).",
+      "Öffne die Komprimierungseinstellungen: Zieh den Regler für die Auflösung nach unten, senke bei Bedarf die Bildrate und entscheide, ob der Ton komprimiert, behalten oder stummgeschaltet wird. Starte dann die Komprimierung.",
+      "Prüfe, um wie viel Prozent die Datei kleiner ist, wechsle zwischen Original und komprimierter Version und sichere oder teile die kleinere Kopie."
+    ]
+  },
+  "guides": {
+    "eyebrow": "Anleitungen",
+    "title": "Video zu groß? Die passende Lösung für jeden Fall",
+    "intro": "Eine Anleitung pro Problem: E-Mail-Limits, WhatsApp, Qualität, HEVC. Jede beginnt mit einer klaren Antwort, dann folgen die genauen Schritte.",
+    "hub_link_text": "Alle Anleitungen",
+    "read_more": "Anleitung lesen",
+    "hub": {
+      "title": "Anleitungen: iPhone-Videos komprimieren und verkleinern",
+      "description": "Schritt-für-Schritt-Anleitungen: iPhone-Videos für E-Mail und WhatsApp komprimieren, ohne Qualitätsverlust verkleinern und in HEVC umwandeln.",
+      "h1": "Anleitungen: iPhone-Videos klein genug zum Senden machen",
+      "intro": "Jede Anleitung beginnt mit einer direkten Antwort, erklärt, was iOS allein kann und was nicht, und zeigt dann die Schritte in Compress Video."
+    },
+    "labels": {
+      "home": "Startseite",
+      "guides": "Anleitungen",
+      "breadcrumb_aria": "Brotkrumen-Navigation",
+      "updated": "Aktualisiert",
+      "reading_time": "{n} Min. Lesezeit",
+      "quick_answer": "Kurze Antwort",
+      "faq_heading": "Häufige Fragen",
+      "related": "Verwandte Anleitungen",
+      "all_guides": "Alle Anleitungen",
+      "disclaimer": "Compress Video sichert eine neue, kleinere Kopie deines Videos. Das Original bleibt unverändert, bis du es löschst. Die Upload-Limits anderer Dienste ändern sich; prüfe sie beim jeweiligen Dienst, wenn eine Datei knapp am Limit liegt."
+    },
+    "default_cta": {
+      "title": "Mit Compress Video erledigen",
+      "text": "Kostenlos im App Store. Clip wählen, komprimieren, kleinere Kopie sichern."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "title": "Videos komprimieren auf dem iPhone: häufige Fragen",
+    "intro": "Zuerst die kurze Antwort. Wo es eine Anleitung gibt, ist sie verlinkt.",
+    "learn_more_label": "Mehr erfahren"
+  },
+  "cta": {
+    "eyebrow": "Bereit?",
+    "title": "Dein nächstes Video geht beim ersten Versuch raus.",
+    "text": "Lade Compress Video, wähle den Clip, der sich nicht senden lässt, und sichere in Sekunden eine kleinere Kopie.",
+    "note": "Kostenloser Download · iOS 18.6 oder neuer · auf dem Gerät"
+  },
+  "footer": {
+    "copyright": "© {year} c-basso · Compress Video",
+    "tagline": "Videos komprimieren auf dem iPhone. Kleinere Dateien, derselbe Moment.",
+    "links_aria": "Fußzeile",
+    "last_updated_label": "Seite zuletzt aktualisiert:",
+    "privacy_link": "Datenschutzrichtlinie",
+    "terms_link": "Nutzungsbedingungen",
+    "app_store_link_text": "Im App Store ansehen",
+    "guides_link_text": "Anleitungen",
+    "languages_label": "Diese Seite in anderen Sprachen"
+  },
+  "llms": {
+    "entity": [
+      "App Store title: \"Video File Compressor\", subtitle \"Compress Video – Reduce size\"",
+      "Category: iOS app, App Store category Productivity",
+      "Primary use case: make a video file on iPhone smaller so it sends, uploads or stops filling storage",
+      "Core workflow: import (Photos, Files, Share Sheet, Action extension) -> optional trim -> Compress settings (resolution, frame rate, audio compress/keep/mute) -> Compress (HEVC) -> compare Original/Compressed -> Download Compressed",
+      "Processing on device; videos are not uploaded",
+      "Publisher: Vladimir Ivakhnenko (c-basso)"
+    ],
+    "numbers": [
+      "Example from the App Store screenshots: 1.7 MB H.264 clip -> 240 KB HEVC (86% smaller)",
+      "Requires iOS 18.6 or later; 27.9 MB download; app localized in 31 languages",
+      "Price: free download (daily convert/share limit, one saved project); premium in-app purchase removes the limit"
+    ]
+  },
+  "seo": {
+    "breadcrumb_home": "Startseite",
+    "faq": [
+      {
+        "question": "Wie komprimiere ich ein Video auf dem iPhone?",
+        "answer": "Öffne Compress Video, wähle den Clip aus Fotos oder Dateien (oder teile ihn an die App), öffne die Komprimierungseinstellungen und zieh den Regler für die Auflösung nach unten (oder senke Bildrate und Ton). Starte die Komprimierung und sichere die kleinere Kopie. Die App zeigt die Größe von Original und komprimierter Version, bevor du sicherst.",
+        "guide": "video-komprimieren-iphone"
+      },
+      {
+        "question": "Wie verkleinere ich ein Video auf dem iPhone ohne Qualitätsverlust?",
+        "answer": "In Grenzen geht das. Allein die Umwandlung in HEVC halbiert H.264-Dateien oft ungefähr, bei gleicher Auflösung. Behalte die Auflösung bei, senke die Bildrate nur bei ruhigen Aufnahmen wie Interviews und vergleiche Original und komprimierte Version, bevor du sicherst.",
+        "guide": "video-verkleinern-iphone-ohne-qualitaetsverlust"
+      },
+      {
+        "question": "Wie sende ich ein Video per E-Mail, das zu groß ist?",
+        "answer": "Gmail nimmt Anhänge bis 25 MB an, Outlook.com bis 20 MB. Komprimiere den Clip, bis die komprimierte Größe unter diesem Limit liegt, und hänge ihn dann an. Für alles Größere verschickt Mail Drop von Apple statt der Datei einen Download-Link.",
+        "guide": "grosses-video-per-e-mail-senden-iphone"
+      },
+      {
+        "question": "Warum meldet mein iPhone, dass das Video zu groß zum Senden ist?",
+        "answer": "Nachrichten, Mailserver und Mobilfunkanbieter begrenzen die Größe von Anhängen. Eine Minute 4K-Video hat oft deutlich mehr als 150 MB und scheitert deshalb. Kürze den Clip und komprimiere ihn mit geringerer Auflösung, dann geht er als normaler Anhang raus.",
+        "guide": "video-zu-gross-zum-senden-iphone"
+      },
+      {
+        "question": "Wie sende ich ein langes Video per WhatsApp, ohne dass es unscharf wird?",
+        "answer": "WhatsApp komprimiert Videos, die du als Medien sendest, noch einmal. Komprimiere das Video vorher selbst, damit du die Qualität bestimmst, oder sende die komprimierte Datei als Dokument: WhatsApp nimmt Dokumente bis 2 GB an und komprimiert sie nicht erneut.",
+        "guide": "video-fuer-whatsapp-komprimieren-iphone"
+      },
+      {
+        "question": "Wie klein muss ein Video für Discord sein?",
+        "answer": "Mit einem kostenlosen Discord-Account kannst du Dateien bis 20 MB hochladen (seit August 2026). Nitro Basic erlaubt 50 MB, Nitro 500 MB. Komprimiere, bis die komprimierte Größe unter deinem Limit liegt, und teile die Datei dann an Discord.",
+        "guide": ""
+      },
+      {
+        "question": "Warum sehen Videos vom iPhone auf Android unscharf aus?",
+        "answer": "Wenn iMessage nicht verfügbar ist, geht das Video als MMS raus, und die Mobilfunkanbieter stauchen es auf eine winzige Datei zusammen. Komprimiere das Video selbst auf eine sinnvolle Größe und sende es über WhatsApp, Telegram, E-Mail oder als Link.",
+        "guide": ""
+      },
+      {
+        "question": "Kann ich ein Video vor dem Komprimieren kürzen?",
+        "answer": "Ja. Öffne das Kürzen, zieh die Griffe so, dass nur der benötigte Teil bleibt, sichere und komprimiere dann. Überflüssiges Material zu entfernen ist der schnellste Weg zu einer kleineren Datei, ganz ohne Qualitätsverlust.",
+        "guide": ""
+      },
+      {
+        "question": "Schafft das Komprimieren von Videos Speicherplatz auf meinem iPhone?",
+        "answer": "Ja, sobald du die komprimierte Kopie behältst und das Original löschst. 4K- und Zeitlupen-Clips schrumpfen am stärksten. Gelöschte Originale bleiben 30 Tage im Album „Zuletzt gelöscht“; leere es, um den Platz sofort freizugeben.",
+        "guide": ""
+      },
+      {
+        "question": "Was ist HEVC und warum macht es Videos kleiner?",
+        "answer": "HEVC (H.265) ist ein neuerer Video-Codec, der dasselbe Bild mit weniger Daten speichert als H.264. Compress Video exportiert immer in HEVC. Deshalb schrumpfen ältere H.264-Clips oft deutlich, selbst bei gleicher Auflösung.",
+        "guide": "video-in-hevc-umwandeln-iphone"
+      },
+      {
+        "question": "Wie sehe ich auf dem iPhone, wie groß ein Video ist?",
+        "answer": "Öffne das Video in Fotos und tippe auf die Infotaste (ⓘ): Die Größe steht unter dem Gerätenamen. In Dateien steht sie in der Listenansicht neben dem Dateinamen. Compress Video zeigt außerdem die Größe von Original und komprimierter Version nebeneinander.",
+        "guide": ""
+      },
+      {
+        "question": "Ist Compress Video kostenlos?",
+        "answer": "Der Download ist kostenlos und enthält ein Tageslimit für Komprimieren und Teilen sowie ein gesichertes Projekt. Ein Premium-In-App-Kauf hebt das Tageslimit auf und schaltet weitere Projekte frei. Die aktuellen Preise stehen im App Store.",
+        "guide": "",
+        "learn_more_url": "__APP_STORE_URL__",
+        "learn_more_title": "Video File Compressor im App Store: kostenloser Download und aktuelle Preise",
+        "learn_more_label": "Preise im App Store ansehen"
+      },
+      {
+        "question": "Werden meine Videos auf einen Server hochgeladen?",
+        "answer": "Nein. Die Komprimierung läuft auf deinem iPhone. Die App lädt dein Video nicht auf einen Server, um es zu komprimieren; private Clips bleiben auf deinem Gerät.",
+        "guide": "video-komprimieren-iphone#privacy"
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Video File Compressor",
+        "alternateName": "Compress Video – Reduce size",
+        "operatingSystem": "iOS 18.6 oder neuer",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "ProductivityApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "category": "free"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
+        "inLanguage": [
+          "en",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fil",
+          "fi",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "hu",
+          "id",
+          "it",
+          "ja",
+          "ko",
+          "ms",
+          "nb",
+          "pl",
+          "pt",
+          "ro",
+          "ru",
+          "zh-Hans",
+          "zh-Hant",
+          "sk",
+          "es",
+          "sv",
+          "th",
+          "tr",
+          "uk",
+          "vi"
+        ],
+        "featureList": [
+          "Videos auf dem iPhone in HEVC komprimieren",
+          "Vor dem Komprimieren kürzen",
+          "Auflösung, Bildrate und Ton anpassen (komprimieren, behalten oder stummschalten)",
+          "Dateigröße von Original und komprimierter Version vergleichen",
+          "Import aus Fotos, Dateien, dem Teilen-Menü oder der Aktionserweiterung",
+          "In Fotos sichern oder an jede App teilen",
+          "Verarbeitung auf dem Gerät, ohne Upload"
+        ],
+        "description": "iPhone-App, die Videodateien komprimiert: kürzen, in HEVC neu kodieren mit Reglern für Auflösung, Bildrate und Ton, Größen vergleichen und eine kleinere Kopie sichern. Die Verarbeitung bleibt auf dem Gerät."
+      },
+      "organization": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "c-basso",
+        "url": "https://compressvideoapp.com/",
+        "logo": "https://compressvideoapp.com/img/app-icon.webp",
+        "description": "Unabhängiger Entwickler (Vladimir Ivakhnenko) von iOS-Apps.",
+        "sameAs": [
+          "https://x.com/c__basso",
+          "https://apps.apple.com/developer/id1239180595"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Compress Video",
+        "url": "https://compressvideoapp.com/"
+      },
+      "howto": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Video auf dem iPhone mit Compress Video komprimieren",
+        "description": "Video wählen, kürzen, Auflösung, Bildrate und Ton festlegen, in HEVC komprimieren und die kleinere Kopie sichern.",
+        "totalTime": "PT1M",
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "Compress Video für das iPhone"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Video wählen",
+            "text": "Wähle ein Video aus Fotos oder Dateien oder teile es an Compress Video."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Kürzen",
+            "text": "Öffne das Kürzen und behalte nur den Teil, den du brauchst."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Komprimieren",
+            "text": "Öffne die Komprimierungseinstellungen, zieh den Regler für die Auflösung nach unten, senke bei Bedarf die Bildrate, wähle die Ton-Option und starte die Komprimierung."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Sichern",
+            "text": "Vergleiche Original und komprimierte Version und sichere dann die kleinere Kopie."
+          }
+        ]
+      }
+    }
+  }
+}

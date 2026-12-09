@@ -79,3 +79,6 @@ Locales, worldwide: `動画 圧縮 iphone` 55 · de `video komprimieren iphone` 
 - iCloud Link (Photos): expires after 30 days, needs iCloud Photos, not available in every region (Apple Support)
 - LINE: chat video cut at 5 minutes (consistent across JP tests); file send ≈ 1 GB (user reports, not in LINE help); chat video size limit not published
 - MMS: Verizon 3.5 MB video; other US carriers ≈ 1 MB; iMessage: no official limit, ≈ 100 MB commonly reported; Messenger files 100 MB (raised from 25 MB in 2025, sources disagree)
+
+## Locales
+Decision, Trends data per language, German rollout plan and checkpoint: `keywords/locales-plan.md`.

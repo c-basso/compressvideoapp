@@ -1,0 +1,120 @@
+{
+  "en_slug": "how-to-convert-video-to-hevc-on-iphone",
+  "priority": 10,
+  "title": "Video in HEVC umwandeln auf dem iPhone (H.264 zu H.265)",
+  "description": "H.264-Videos auf dem iPhone in HEVC (H.265) umwandeln und die Dateigröße bei gleicher Auflösung oft etwa halbieren. Was HEVC ist und wie es in 1 Minute geht.",
+  "h1": "Video auf dem iPhone in HEVC umwandeln",
+  "eyebrow": "HEVC",
+  "card_title": "Video in HEVC umwandeln",
+  "card_summary": "H.264 → H.265 ist der größte kostenlose Größengewinn für ältere Clips und Downloads.",
+  "keywords": "video in hevc umwandeln iphone, h264 in hevc umwandeln iphone, h264 zu h265 iphone, mp4 in hevc umwandeln, high efficiency video iphone, hevc konvertieren iphone",
+  "quick_answer": "HEVC (H.265) speichert dasselbe Bild mit weniger Daten als H.264. Compress Video exportiert immer in HEVC: Öffne den H.264-Clip, behalte die Auflösung, wenn du möchtest, starte die Komprimierung und sichere das Ergebnis. Viele H.264-Clips sind danach etwa halb so groß.",
+  "intro": [
+    "Neue iPhone-Aufnahmen sind bereits HEVC, wenn unter Einstellungen → Kamera → Formate „High Efficiency“ eingestellt ist. Downloads, Bildschirmaufnahmen aus anderen Apps, ältere Videos und alles, was mit „Maximale Kompatibilität“ aufgenommen wurde, sind oft H.264."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Dateidetails in Compress Video mit dem Codec H.264 vor der Umwandlung",
+    "caption": "Prüfe den Codec: H.264-Clips profitieren am meisten von HEVC."
+  },
+  "sections": [
+    {
+      "heading": "H.264 oder HEVC",
+      "paragraphs": [
+        "Dank HEVC kann Compress Video, eine App zum Komprimieren von Videos auf dem iPhone, einen H.264-Clip verkleinern, ohne die Auflösung zu senken. Der Codec erledigt den Großteil der Arbeit; das Bild bleibt auf dem Display gleich groß."
+      ],
+      "table": {
+        "head": [
+          "",
+          "H.264 (AVC)",
+          "HEVC (H.265)"
+        ],
+        "rows": [
+          [
+            "Dateigröße bei gleicher Qualität",
+            "Größer",
+            "Oft etwa die Hälfte"
+          ],
+          [
+            "Wiedergabe",
+            "Überall",
+            "iPhone, Mac, moderne Android-Geräte und Windows mit Unterstützung"
+          ],
+          [
+            "iPhone-Einstellung",
+            "Maximale Kompatibilität",
+            "High Efficiency"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "url": "/de/",
+          "text": "Compress Video: Videos komprimieren auf dem iPhone"
+        }
+      ]
+    },
+    {
+      "heading": "Nach HEVC immer noch zu groß?",
+      "paragraphs": [
+        "Den Codec zu wechseln ist der erste, kostenlose Schritt. Lässt sich die Datei trotzdem nicht senden, senke in den Komprimierungseinstellungen Auflösung oder Bildrate oder schneide weg, was du nicht brauchst."
+      ],
+      "links": [
+        {
+          "url": "/de/anleitungen/video-verkleinern-iphone-ohne-qualitaetsverlust/",
+          "text": "Video auf dem iPhone verkleinern ohne Qualitätsverlust"
+        },
+        {
+          "url": "/de/anleitungen/video-zu-gross-zum-senden-iphone/",
+          "text": "Video zu groß zum Senden auf dem iPhone"
+        }
+      ]
+    },
+    {
+      "heading": "Wann du nicht umwandeln solltest",
+      "paragraphs": [
+        "Ist das Video für ein sehr altes Gerät oder einen Arbeitsablauf gedacht, der nur H.264 akzeptiert, behalte das Original."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "H.264 in HEVC umwandeln",
+    "intro": "Ein Durchgang, ohne Qualitätseinstellungen zu erraten.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Clip öffnen",
+        "text": "Wähle das Video in Compress Video und prüfe, ob als Codec H.264 angezeigt wird."
+      },
+      {
+        "name": "Auflösung behalten",
+        "text": "Lass in den Komprimierungseinstellungen den Regler für die Auflösung auf 100 % und behalte die Bildrate, wenn du nur den Codec ändern willst."
+      },
+      {
+        "name": "Komprimieren",
+        "text": "Starte die Komprimierung. Das Ergebnis ist in HEVC kodiert."
+      },
+      {
+        "name": "Sichern",
+        "text": "Vergleiche die Größen und sichere die kleinere Kopie."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist H.265 dasselbe wie HEVC?",
+      "answer": "Ja. HEVC steht für High Efficiency Video Coding und wird auch H.265 genannt."
+    }
+  ],
+  "related": [
+    "video-verkleinern-iphone-ohne-qualitaetsverlust",
+    "video-komprimieren-iphone",
+    "video-zu-gross-zum-senden-iphone"
+  ],
+  "cta": {
+    "title": "In Compress Video in HEVC umwandeln",
+    "text": "Kostenlose App zum Komprimieren von Videos auf dem iPhone. H.264-Clip öffnen, komprimieren, HEVC-Kopie sichern."
+  },
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}

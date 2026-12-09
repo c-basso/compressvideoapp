@@ -1,0 +1,113 @@
+{
+  "en_slug": "how-to-reduce-video-size-on-iphone-without-losing-quality",
+  "priority": 2,
+  "title": "Video verkleinern auf dem iPhone ohne Qualitätsverlust",
+  "description": "Video auf dem iPhone verkleinern und scharf halten: in HEVC umwandeln, Auflösung behalten, kürzen. Bildrate und Auflösung erst senken, wenn es zu groß bleibt.",
+  "h1": "Video auf dem iPhone verkleinern, ohne Qualität zu verlieren",
+  "eyebrow": "Qualität behalten",
+  "card_title": "Verkleinern ohne Qualitätsverlust",
+  "card_summary": "Welche Einstellungen Größe sparen, ohne dass man es sieht, und welche du besser nicht anfasst.",
+  "keywords": "video verkleinern iphone, video verkleinern ohne qualitätsverlust iphone, videogröße reduzieren iphone, video komprimieren ohne qualitätsverlust, iphone video dateigröße verringern, video mb reduzieren iphone, iphone videoqualität reduzieren",
+  "quick_answer": "Ändere den Codec, nicht das Bild. Wenn du einen H.264-Clip bei gleicher Auflösung in HEVC umwandelst, halbiert sich die Größe oft ungefähr. Schneide danach ungenutzte Sekunden weg. Senke Auflösung oder Bildrate nur, wenn die Datei immer noch zu groß ist, und vergleiche vor dem Sichern Original und komprimierte Version.",
+  "intro": [
+    "Jede Komprimierung wirft Daten weg. Das Ziel ist, das wegzuwerfen, was am wenigsten zählt, und das zu behalten, was du tatsächlich siehst.",
+    "Das ist die Reihenfolge, mit der Clips scharf bleiben: von kostenlosen Gewinnen bis zu echten Kompromissen."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/4.webp",
+    "alt": "Umschalter zwischen Original und komprimierter Version in Compress Video, Ergebnis 86 % kleiner",
+    "caption": "Wechsle zwischen Original und komprimierter Version, um die Qualität vor dem Sichern zu prüfen."
+  },
+  "sections": [
+    {
+      "heading": "Änderungen, die am wenigsten kosten",
+      "ordered": false,
+      "list": [
+        "H.264 bei gleicher Auflösung in HEVC umwandeln.",
+        "Anfang und Ende wegschneiden, die du nicht brauchst.",
+        "Den Ton stummschalten, wenn er bei dem Clip keine Rolle spielt."
+      ],
+      "links": [
+        {
+          "url": "/de/",
+          "text": "App zum Verkleinern von iPhone-Videos, die die Qualität erhält (HEVC)"
+        }
+      ]
+    },
+    {
+      "heading": "Kompromisse nur bei Bedarf",
+      "list": [
+        "4K → 1080p: auf dem Handy unsichtbar, auf dem Fernseher sichtbar.",
+        "60 → 30 fps: gut für Gespräche und Bildschirmaufnahmen, bei Sport weniger flüssig.",
+        "1080p → 720p: in Chats in Ordnung, im Vollbild auf dem Laptop weich."
+      ]
+    },
+    {
+      "heading": "Prüfen, welchen Codec dein Clip nutzt",
+      "paragraphs": [
+        "In Compress Video zeigen die Dateidetails den Codec, bevor du komprimierst. Steht dort H.264, bringt dir HEVC allein am meisten. Die Screenshots im App Store zeigen einen H.264-Clip mit 460×816, der von 1,7 MB auf 240 KB schrumpft. In diesem Beispiel werden auch Auflösung und Bildrate gesenkt; rechne also mit weniger, wenn du beides behältst."
+      ]
+    },
+    {
+      "heading": "Nach der Aufnahme oder vor der Aufnahme",
+      "paragraphs": [
+        "Für künftige Videos nimmt Einstellungen → Kamera → Formate → High Efficiency in HEVC auf, und unter „Video aufnehmen“ kannst du 1080p statt 4K wählen. Videos, die du schon hast, kodierst du in einer App neu."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Mit Compress Video verkleinern und Qualität behalten",
+    "intro": "Beginne mit den sicheren Änderungen; senke nur weiter, wenn die Datei noch zu groß ist.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Clip öffnen",
+        "text": "Wähle das Video in Compress Video und prüfe Codec, Auflösung und Bildrate."
+      },
+      {
+        "name": "Kürzen",
+        "text": "Öffne das Kürzen und schneide weg, was du nicht brauchst."
+      },
+      {
+        "name": "Auflösung zuerst behalten",
+        "text": "Lass in den Komprimierungseinstellungen den Regler für die Auflösung auf 100 %, behalte die Bildrate, lass den Ton komprimieren und starte die Komprimierung."
+      },
+      {
+        "name": "Vergleichen",
+        "text": "Wechsle zwischen Original und komprimierter Version. Ist die Datei noch zu groß, senke die Bildrate oder zieh den Regler ein Stück nach unten und komprimiere erneut."
+      },
+      {
+        "name": "Sichern",
+        "text": "Sichere die kleinere Kopie und behalte das Original, bis du mit der Kopie zufrieden bist."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Verschlechtert HEVC die Qualität?",
+      "answer": "HEVC speichert vergleichbare Qualität mit weniger Daten als H.264. Deshalb nimmt das iPhone mit der Einstellung „High Efficiency“ standardmäßig in HEVC auf."
+    },
+    {
+      "question": "Läuft das komprimierte Video auf Android oder Windows?",
+      "answer": "Moderne Android-Handys und Windows mit HEVC-Unterstützung spielen es ab. Für sehr alte Geräte senkst du besser die Auflösung und teilst über eine App, die beim Hochladen umwandelt."
+    },
+    {
+      "question": "Wie reduziere ich die Videoqualität auf dem iPhone, damit Dateien kleiner werden?",
+      "answer": "Für neue Aufnahmen wählst du unter Einstellungen → Kamera → Video aufnehmen eine geringere Auflösung oder Bildrate und stellst unter Einstellungen → Kamera → Formate „High Efficiency“ (HEVC) ein. Videos, die du schon aufgenommen hast, komprimierst du in Compress Video: Zieh den Regler für die Auflösung nach unten oder senke die Bildrate."
+    },
+    {
+      "question": "Wie verkleinere ich ein Video auf dem iPhone am schnellsten?",
+      "answer": "Öffne den Clip in Compress Video und komprimiere ihn in HEVC mit der ursprünglichen Auflösung. Ist er noch zu groß, schneide ungenutzte Sekunden weg, senke dann die Auflösung Schritt für Schritt und vergleiche Original und komprimierte Version."
+    },
+    {
+      "question": "Wie komprimiere ich eine Videodatei ohne Qualitätsverlust?",
+      "answer": "Ändere den Codec, nicht das Bild: Wandle H.264 bei gleicher Auflösung und Bildrate in HEVC um und schneide ungenutzte Sekunden weg. Das spart meist die meisten Megabyte, ohne dass man einen Unterschied sieht."
+    }
+  ],
+  "related": [
+    "video-in-hevc-umwandeln-iphone",
+    "video-komprimieren-iphone"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09"
+}
