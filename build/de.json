@@ -361,23 +361,23 @@
         "step": [
           {
             "@type": "HowToStep",
-            "name": "Video wählen",
-            "text": "Wähle ein Video aus Fotos oder Dateien oder teile es an Compress Video."
+            "name": "Wähle ein Video",
+            "text": "Wähle ein Video aus Fotos oder Dateien oder teile es aus einer anderen App an Compress Video."
           },
           {
             "@type": "HowToStep",
             "name": "Kürzen",
-            "text": "Öffne das Kürzen und behalte nur den Teil, den du brauchst."
+            "text": "Kürze das Video, um Überflüssiges zu entfernen (optional)."
           },
           {
             "@type": "HowToStep",
             "name": "Komprimieren",
-            "text": "Öffne die Komprimierungseinstellungen, zieh den Regler für die Auflösung nach unten, senke bei Bedarf die Bildrate, wähle die Ton-Option und starte die Komprimierung."
+            "text": "Öffne die Komprimierungseinstellungen: Zieh den Regler für die Auflösung nach unten, senke bei Bedarf die Bildrate und entscheide, ob der Ton komprimiert, behalten oder stummgeschaltet wird. Starte dann die Komprimierung."
           },
           {
             "@type": "HowToStep",
-            "name": "Sichern",
-            "text": "Vergleiche Original und komprimierte Version und sichere dann die kleinere Kopie."
+            "name": "Prüfe, um wie viel Prozent die Datei kleiner ist",
+            "text": "Prüfe, um wie viel Prozent die Datei kleiner ist, wechsle zwischen Original und komprimierter Version und sichere oder teile die kleinere Kopie."
           }
         ]
       }

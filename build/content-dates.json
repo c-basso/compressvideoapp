@@ -1,0 +1,214 @@
+{
+  "pages": {
+    "guide:de:grosses-video-per-e-mail-senden-iphone": {
+      "hash": "c5872fb4483989318b9dae9616b6bf72cad3ba4e",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:de:video-fuer-whatsapp-komprimieren-iphone": {
+      "hash": "2c09c74aa5bea66d8d261657c65084447ba854e8",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:de:video-in-hevc-umwandeln-iphone": {
+      "hash": "63444751c87d737d0be122a4adb0d82eeeb3372c",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:de:video-komprimieren-iphone": {
+      "hash": "6d6d746d3737254c387939e019c7a353579235df",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:de:video-verkleinern-iphone-ohne-qualitaetsverlust": {
+      "hash": "0415126bf6e3784dc2c4700f543d2869d01584ed",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:de:video-zu-gross-zum-senden-iphone": {
+      "hash": "e1c5989959156b30eef0f087192cf2d02a15c38c",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:en:how-to-check-video-size-on-iphone": {
+      "hash": "2158f5be45fb6049ece92bc580bc66da563722d8",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:en:how-to-compress-a-video-for-whatsapp": {
+      "hash": "b4d4ec6a4af50af3b3448ce045a0acbec2828e83",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-compress-a-video-on-iphone": {
+      "hash": "a4267488c972854b670107bdd9a9ab5dbb6e0767",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-convert-video-to-hevc-on-iphone": {
+      "hash": "70ef93f2e5ed817051a879d839afee777538d133",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-email-a-large-video-from-iphone": {
+      "hash": "30c250a3fcdf3e0d78b0535bb589d2fda99d8e64",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-free-up-iphone-storage-from-videos": {
+      "hash": "7128c44d974101f2e1515c3cf2d277b3f28f2bac",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-lower-video-quality-on-iphone": {
+      "hash": "4c8e1853ef233998b727539c0f2998bb7384c31d",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:en:how-to-make-a-video-smaller-for-discord": {
+      "hash": "5a9af8036ce85236c654c1a2f1f1595ac1b3bd64",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-reduce-video-size-on-iphone-without-losing-quality": {
+      "hash": "d40e762c7c68683dc0493e6c33ade53ab24bd5c1",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-send-a-large-video-from-iphone-to-android": {
+      "hash": "02fed510d1b23c8e2909de29677faca6cb318552",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:how-to-send-a-long-video-from-iphone": {
+      "hash": "e053aaccfb30ba60cb760ebf95f8a27390b7aa7a",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:en:how-to-send-a-long-video-on-line": {
+      "hash": "2a649445e348a5fdfeda68209268ff7e6c939c6f",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:en:how-to-trim-and-compress-a-video-on-iphone": {
+      "hash": "ec78b7296613909e3060ede8b69dc6e98efa7089",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:video-too-large-to-send-on-iphone": {
+      "hash": "06847e7a33d7e6e6a2bbd5b4e2b374d0fddeafc8",
+      "date": "2026-12-17",
+      "published": "2026-10-04"
+    },
+    "guide:en:what-is-mail-drop-on-iphone": {
+      "hash": "462e9cfb2f91ef680a8792ff1e3f2c23aa87037a",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:ja:how-to-check-video-size-on-iphone": {
+      "hash": "6f7d7849c9a948618e66de036e1fb710a8940936",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-compress-a-video-for-whatsapp": {
+      "hash": "3fef6e4a97dc419f2a49173288dec52ff174ca6c",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-compress-a-video-on-iphone": {
+      "hash": "305e613cfa22ad5d5ef03113b00a420acd65e5c9",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-convert-video-to-hevc-on-iphone": {
+      "hash": "b6d01900d5c5eff2f0a7ba34191869749c974556",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-email-a-large-video-from-iphone": {
+      "hash": "67c8fc8514426e6c708e9d307d87cbd11560b5b0",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-free-up-iphone-storage-from-videos": {
+      "hash": "9c85aea1c98cabc27be8f86990569a075d7ba317",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-lower-video-quality-on-iphone": {
+      "hash": "fcc22a2d8e76982d1d9a02349f3e335b881364fa",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:ja:how-to-make-a-video-smaller-for-discord": {
+      "hash": "7a0448bb93443ddf99b766e66cc340ea9e9ef366",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-reduce-video-size-on-iphone-without-losing-quality": {
+      "hash": "e3091e2942e71cb5e972d1845c8be2d3280e7340",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-send-a-large-video-from-iphone-to-android": {
+      "hash": "343e08436340dcfe50d4cb044b8b790f69139c56",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:how-to-send-a-long-video-from-iphone": {
+      "hash": "d306ab215e44096268c9252879e56abbbd2eafd5",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:ja:how-to-send-a-long-video-on-line": {
+      "hash": "ecb41c59a4eb7b6c59c204dd90da0377b345d1b2",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "guide:ja:how-to-trim-and-compress-a-video-on-iphone": {
+      "hash": "ea9fbb6cceb100a3b398c409f7b1e680ef8694e6",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:video-too-large-to-send-on-iphone": {
+      "hash": "7dc9ae52908653db105021667a95ee67a7b7b17b",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "guide:ja:what-is-mail-drop-on-iphone": {
+      "hash": "7e7febb845a12c89a69b5354e67c75693e66d292",
+      "date": "2026-12-17",
+      "published": "2026-12-09"
+    },
+    "home:de": {
+      "hash": "1b321231600ba6827bb766899bb91ac4e80d0bbc",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "home:en": {
+      "hash": "3e42f981212975f4967a4c8d11ebd42ddec96863",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "home:ja": {
+      "hash": "8ebc3369f023d106cbce6c0d240080d6c9dc4b47",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "hub:de": {
+      "hash": "d29e843af1d7ff079e74d1669f81bea6eca81cd3",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "hub:en": {
+      "hash": "267537043e52268db075a84f660eb65588be7bed",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    },
+    "hub:ja": {
+      "hash": "01b1c73c4837664b7783cab30e768c3f6ac20ea0",
+      "date": "2026-12-17",
+      "published": "2026-11-25"
+    }
+  }
+}

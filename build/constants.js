@@ -8,7 +8,7 @@ const DEFAULT_LANGUAGE = 'en';
 
 /**
  * Site locales. Add a code here and a matching `build/<code>.json` to publish a new language
- * (lookup tables for html lang / og:locale / native names live in build.js).
+ * (lookup tables for html lang / og:locale / native names live in website-deploy, lib/build/locales.js).
  */
 const LANGUAGES = [
     DEFAULT_LANGUAGE,
@@ -175,7 +175,7 @@ const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = [
     'BreadcrumbList'
 ];
 
-// IndexNow key; the key file <KEY>.txt at the site root is written by `npm run index:now`.
+// IndexNow key; the key file <KEY>.txt at the site root is written by `npm run index:now` (website-deploy).
 const INDEX_NOW_KEY = 'VprsvtyeguO2iImhduATEjQz7HxWXSBD';
 
 /** Same legal docs as the App Store listing; merged into every locale `footer` in `normalizeFooter`. */
@@ -210,16 +210,6 @@ const SHARED_SITE_META = {
     twitter_image_height: '539'
 };
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
 
 module.exports = {
     SITE_URL,
@@ -245,7 +235,6 @@ module.exports = {
     getGuideSlugs,
     guideUrlForSlug,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
     SHARED_SITE_META,
     FOOTER_PRIVACY_URL,

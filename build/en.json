@@ -362,22 +362,22 @@
           {
             "@type": "HowToStep",
             "name": "Pick a video",
-            "text": "Pick a video from Photos or Files, or share it into Compress Video."
+            "text": "Pick a video from Photos or Files, or share it into Compress Video from any app."
           },
           {
             "@type": "HowToStep",
             "name": "Trim",
-            "text": "Tap Trim Video and keep only the part you need."
+            "text": "Tap Trim Video to cut what you don't need (optional)."
           },
           {
             "@type": "HowToStep",
             "name": "Compress",
-            "text": "Open Compress settings, drag the resolution slider down, lower the frame rate if needed, choose audio, tap Compress."
+            "text": "Open Compress settings: drag the resolution slider down, lower the frame rate if needed, and compress, keep or mute the audio. Tap Compress."
           },
           {
             "@type": "HowToStep",
             "name": "Save",
-            "text": "Compare Original and Compressed, then tap Download Compressed."
+            "text": "Check “N% smaller”, flip Original / Compressed, then tap Download Compressed to save or share."
           }
         ]
       }
